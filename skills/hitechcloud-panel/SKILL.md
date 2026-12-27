@@ -5,7 +5,7 @@ license: MIT
 compatibility: Reference only. Installing the panel needs a Linux server with root SSH access; verifying downloads needs gpg and sha256sum.
 metadata:
   author: HiTechCloud
-  version: "0.3.0"
+  version: "0.3.1"
   docs: https://panel.hitechcloud.vn
 ---
 
@@ -47,10 +47,20 @@ order or pay for the user without explicit approval (see the hitechcloud-billing
 
 ## Install
 
-Follow the installation guide at https://panel.hitechcloud.vn/docs/ (also linked from the website's
-Install page). Download only from the releases of hitechcloudvn/hitechcloud-panel-releases or from the
-URLs in that documentation, and verify every file before installing. Do not invent install commands or
-mirror URLs; quote the documentation.
+On a fresh Linux server, as root over SSH:
+
+```sh
+bash <(curl -fsSL https://get.panel.hitechcloud.vn)
+```
+
+The same script is `install.sh` in hitechcloudvn/hitechcloud-panel-releases:
+`bash <(curl -fsSL https://raw.githubusercontent.com/hitechcloudvn/hitechcloud-panel-releases/main/install.sh)`.
+It downloads `hitechcloudcli` from the latest `cli-v*` release (or `HITECHCLOUD_VERSION` / `--version`),
+checks the GPG signature of `SHA256SUMS` (key below; Ed25519 `SHA256SUMS.sig` when gpg is missing) and the
+checksum, refuses to run anything that does not verify, then runs `hitechcloudcli server-install` with the
+same arguments (`--help` lists them, `--dry-run` shows what would be done). Full guide:
+https://panel.hitechcloud.vn/docs/. Use only these URLs; do not invent mirrors. Installing changes the
+server: confirm with the user which server it is before running it.
 
 ## Verify downloads
 
@@ -93,7 +103,7 @@ demo https://panel.hitechcloud.vn/demo/). Gói: Community miễn phí (3 tài kh
 290.000đ/tháng hoặc 2.900.000đ/năm mỗi máy chủ, dùng thử 30 ngày; Enterprise NOC 190.000đ/IP/tháng (một
 license cho cả dải IP). Đặt mua trên my.hitechcloud.vn: danh mục https://my.hitechcloud.vn/cart/hitechcloud-panel/,
 Enterprise `?cmd=cart&action=add&id=4740`, NOC `id=4742`. Kích hoạt trên máy chủ: `hitechcloudcli license <key>`.
-Cài đặt theo tài liệu https://panel.hitechcloud.vn/docs/; bản build công khai ở
+Cài đặt (root, máy chủ Linux mới): `bash <(curl -fsSL https://get.panel.hitechcloud.vn)` (cùng script `install.sh` trong repo, tự kiểm chữ ký và checksum trước khi chạy); tài liệu https://panel.hitechcloud.vn/docs/; bản build công khai ở
 https://github.com/hitechcloudvn/hitechcloud-panel-releases, luôn kiểm `SHA256SUMS` và chữ ký GPG
 (dấu vân tay `9A8B5A338EF9F1E58AD25368B005666BC054D302`) trước khi cài. Đặt mua, thanh toán cần người dùng
 đồng ý rõ ràng.
