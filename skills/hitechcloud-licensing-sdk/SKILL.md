@@ -1,13 +1,13 @@
 ---
 name: hitechcloud-licensing-sdk
-description: "Use the official HiTechCloud Licensing (ELMS) SDK (repository hitechcloudvn/hitechcloud-licensing-sdk; TypeScript, Python, Go, PHP, Java, C#, Ruby, Rust) to call the HiTechCloud Licensing (ELMS) API from application code. Software licence verification/activation and update checks for HostBill/WHMCS modules and other software, plus signed partner endpoints to create and manage licences. Use when the user writes code, scripts or integrations for HiTechCloud Licensing (ELMS), asks which package to install, how to authenticate, or needs an example call in a given language."
+description: "Use the official HiTechCloud Licensing (ELMS) SDK (repository hitechcloudvn/hitechcloud-licensing-sdk; TypeScript, Python, Go, PHP, Java, C#, Ruby, Rust, Kotlin, Swift, Dart) to call the HiTechCloud Licensing (ELMS) API from application code. Software licence verification/activation and update checks for HostBill/WHMCS modules and other software, plus signed partner endpoints to create and manage licences. Use when the user writes code, scripts or integrations for HiTechCloud Licensing (ELMS), asks which package to install, how to authenticate, or needs an example call in a given language."
 license: MIT
 compatibility: Needs the toolchain of the chosen language and network access to https://licensing.hitechcloud.vn/api.
 metadata:
   author: HiTechCloud
   version: "0.2.0"
   docs: https://developers.hitechcloud.vn/tai-lieu/dich-vu-developer-module-hostbill-whmcs-chuyen-nghiep
-  sdk-version: "0.1.0"
+  sdk-version: "0.2.1"
 ---
 
 # HiTechCloud Licensing (ELMS) SDK
@@ -16,7 +16,7 @@ Software licence verification/activation and update checks for HostBill/WHMCS mo
 
 | | |
 |---|---|
-| Repository | https://github.com/hitechcloudvn/hitechcloud-licensing-sdk (release `v0.1.0`, Go tag `go/v0.1.0`) |
+| Repository | https://github.com/hitechcloudvn/hitechcloud-licensing-sdk (release `v0.2.1`, Go tag `go/v0.2.1`) |
 | API base URL | `https://licensing.hitechcloud.vn/api` |
 | Authentication | `HMAC-SHA256 request signature (`X-Api-Key`, `X-Timestamp`, `X-Signature`)` |
 | Keys / portal | https://licensing.hitechcloud.vn/khach-hang |
@@ -46,20 +46,23 @@ Every option can also be passed to the client constructor. Requests time out aft
 
 ## Install
 
-Packages are built and attached to every [GitHub release](https://github.com/hitechcloudvn/hitechcloud-licensing-sdk/releases); PHP packages are on Packagist and Rust crates on crates.io; publishing to npm, PyPI, Maven Central, NuGet and RubyGems is prepared and switches on once those registry tokens are configured.
+Packages are built and attached to every [GitHub release](https://github.com/hitechcloudvn/hitechcloud-licensing-sdk/releases); PHP packages are on Packagist, Rust crates on crates.io, Kotlin artifacts on GitHub Packages, and the Swift package is used straight from the git tag; publishing to npm, PyPI, Maven Central, NuGet, RubyGems and pub.dev is prepared and switches on once those registry accounts are configured.
 
 | Language | Install |
 |---|---|
-| TypeScript / JavaScript (Node.js 18+) | `npm install https://github.com/hitechcloudvn/hitechcloud-licensing-sdk/releases/download/v0.1.0/hitechcloud-licensing-0.1.0.tgz` |
-| Python 3.10+ | `pip install "hitechcloud-licensing @ git+https://github.com/hitechcloudvn/hitechcloud-licensing-sdk@v0.1.0#subdirectory=python"` |
-| Go 1.21+ | `go get github.com/hitechcloudvn/hitechcloud-licensing-sdk/go@v0.1.0` |
+| TypeScript / JavaScript (Node.js 18+) | `npm install https://github.com/hitechcloudvn/hitechcloud-licensing-sdk/releases/download/v0.2.1/hitechcloud-licensing-0.2.1.tgz` |
+| Python 3.10+ | `pip install "hitechcloud-licensing @ git+https://github.com/hitechcloudvn/hitechcloud-licensing-sdk@v0.2.1#subdirectory=python"` |
+| Go 1.21+ | `go get github.com/hitechcloudvn/hitechcloud-licensing-sdk/go@v0.2.1` |
 | PHP 8.1+ | `composer require hitechcloud/licensing-sdk` ([Packagist](https://packagist.org/packages/hitechcloud/licensing-sdk)) |
-| Java 17+ | download `hitechcloud-licensing-0.1.0.jar` from the release (Maven `vn.hitechcloud:hitechcloud-licensing:0.1.0` once published) |
-| C# / .NET 8 | download `HiTechCloud.Licensing.0.1.0.nupkg` from the release (`dotnet add package HiTechCloud.Licensing` once published) |
-| Ruby 3.1+ | `gem "hitechcloud-licensing", git: "https://github.com/hitechcloudvn/hitechcloud-licensing-sdk", tag: "v0.1.0", glob: "ruby/*.gemspec"` |
+| Java 17+ | download `hitechcloud-licensing-0.2.1.jar` from the release (Maven `vn.hitechcloud:hitechcloud-licensing:0.2.1` once published) |
+| C# / .NET 8 | download `HiTechCloud.Licensing.0.2.1.nupkg` from the release (`dotnet add package HiTechCloud.Licensing` once published) |
+| Ruby 3.1+ | `gem "hitechcloud-licensing", git: "https://github.com/hitechcloudvn/hitechcloud-licensing-sdk", tag: "v0.2.1", glob: "ruby/*.gemspec"` |
 | Rust (stable) | `cargo add hitechcloud-licensing` ([crates.io](https://crates.io/crates/hitechcloud-licensing)) |
+| Kotlin (JVM 8+, Android) | `implementation("vn.hitechcloud:hitechcloud-licensing-kotlin:0.2.1")` from GitHub Packages ([setup](https://github.com/hitechcloudvn/hitechcloud-licensing-sdk/blob/main/kotlin/README.md#install); Maven Central once published) |
+| Swift 5.9+ (iOS 15+, macOS 12+, Linux) | `.package(url: "https://github.com/hitechcloudvn/hitechcloud-licensing-sdk.git", from: "0.2.1")`, product `HiTechCloudLicensing` |
+| Dart 3.3+ / Flutter | `hitechcloud_licensing: {git: {url: https://github.com/hitechcloudvn/hitechcloud-licensing-sdk.git, path: dart, ref: v0.2.1}}` (`dart pub add hitechcloud_licensing` once on pub.dev) |
 
-Registry status was checked on 2026-12-27: Packagist and proxy.golang.org serve this SDK; npm, PyPI, Maven Central, NuGet and RubyGems do not yet, so install from the GitHub release assets (each release also carries `SHA256SUMS`). Re-check the repository README for the current command.
+Registry status was checked on 2026-12-27: Packagist and proxy.golang.org serve this SDK; npm, PyPI, Maven Central, NuGet and RubyGems do not yet, so install from the GitHub release assets (Kotlin from GitHub Packages, which needs a token with `read:packages`; Swift straight from the git tag; Dart from git; each release also carries `SHA256SUMS`). Re-check the repository README for the current command.
 
 ## Examples
 
@@ -145,4 +148,4 @@ Every client also has a generic `request` method for paths the SDK does not wrap
 
 ## Tóm tắt tiếng Việt
 
-SDK chính thức cho HiTechCloud Licensing (ELMS) (repo hitechcloudvn/hitechcloud-licensing-sdk, 8 ngôn ngữ, bản v0.1.0). Base URL `https://licensing.hitechcloud.vn/api`, xác thực `HMAC-SHA256 request signature (`X-Api-Key`, `X-Timestamp`, `X-Signature`)`. PHP cài bằng Composer (Packagist), Go bằng `go get` (proxy.golang.org); npm/PyPI/Maven/NuGet/RubyGems chưa có nên cài từ tệp trong GitHub Release. Không ghi cứng khoá; thử ở OTE/khoá giới hạn trước; lệnh tốn tiền hoặc không hoàn tác phải hỏi người dùng trước.
+SDK chính thức cho HiTechCloud Licensing (ELMS) (repo hitechcloudvn/hitechcloud-licensing-sdk, 11 ngôn ngữ, thêm Kotlin, Swift, Dart, bản v0.2.1). Base URL `https://licensing.hitechcloud.vn/api`, xác thực `HMAC-SHA256 request signature (`X-Api-Key`, `X-Timestamp`, `X-Signature`)`. PHP cài bằng Composer (Packagist), Go bằng `go get` (proxy.golang.org); npm/PyPI/Maven/NuGet/RubyGems chưa có nên cài từ tệp trong GitHub Release; Kotlin từ GitHub Packages, Swift theo tag git, Dart từ git. Không ghi cứng khoá; thử ở OTE/khoá giới hạn trước; lệnh tốn tiền hoặc không hoàn tác phải hỏi người dùng trước.

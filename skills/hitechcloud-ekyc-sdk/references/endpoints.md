@@ -1,6 +1,6 @@
 # HiTechCloud eKYC API endpoints
 
-Generated from the README of https://github.com/hitechcloudvn/hitechcloud-ekyc-sdk (v0.1.0). Paths are relative to `https://ekyc-api.hitechcloud.vn/v1`.
+Generated from the README of https://github.com/hitechcloudvn/hitechcloud-ekyc-sdk (v0.2.1). Paths are relative to `https://ekyc-api.hitechcloud.vn/v1`.
 
 | Group | Method | Path | Description |
 |---|---|---|---|

@@ -1,6 +1,6 @@
 # HiTechCloud Registrar endpoints
 
-Generated from the README of https://github.com/hitechcloudvn/hitechcloud-registrar-sdk (v0.1.0). Paths are relative to `https://epp.hitechcloud.vn/v1`.
+Generated from the README of https://github.com/hitechcloudvn/hitechcloud-registrar-sdk (v0.2.0). Paths are relative to `https://epp.hitechcloud.vn/v1`.
 
 | Group | Method | Path | Description |
 |---|---|---|---|

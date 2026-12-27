@@ -5,7 +5,7 @@ license: MIT
 compatibility: Needs network access to api.hitechcloud.vn, ote.hitechcloud.vn or my.hitechcloud.vn. The optional helper script needs Python 3.9+ (standard library only).
 metadata:
   author: HiTechCloud
-  version: "0.1.0"
+  version: "0.3.0"
   docs: https://developers.hitechcloud.vn/user-api
 ---
 
@@ -27,6 +27,22 @@ https://github.com/hitechcloudvn/hitechcloud-sdk.
 
 Always let `HITECHCLOUD_API_URL` override any preset. The OpenAPI file uses `/api/...` paths; drop that
 prefix when joining with the base URLs above.
+
+## OTE sandbox
+
+OTE (`https://ote.hitechcloud.vn/api`) is the test environment of the User API. It simulates the
+calls an integration needs, with simulated state and no billing:
+
+| Area | Simulated calls |
+|---|---|
+| Account | `GET /details`, `GET /balance` |
+| Catalogue and orders | `GET /category`, `GET /category/{category_id}/product`, `POST /order/{product_id}`, `POST /order` |
+| Domains | `GET /domain/order`, `POST /domain/order` (register) |
+| SSL certificates | `/certificate`, `/certificate/{id}`, `/certificate/{id}/crt`, `/certificate/order` |
+| Virtual machines | power (`start`, `stop`, `reboot`, `shutdown`) and `suspend` / `unsuspend` under `/service/{id}/vms/...` |
+
+Calls outside the simulated set may answer `501 ote_not_simulated`; that is expected on OTE. Build and
+test against OTE first, then switch the base URL to production only when the user asks.
 
 ## Authentication
 
@@ -95,7 +111,9 @@ refuses any write method unless `--yes` is passed.
 
 Skill gọi **User API** của HiTechCloud (REST JSON của cổng my.hitechcloud.vn). Base URL: production
 `https://api.hitechcloud.vn/api` (đường dẫn không lặp lại tiền tố `/api`), OTE `https://ote.hitechcloud.vn/api`
-(sandbox); biến `HITECHCLOUD_API_URL` ghi đè.
+(sandbox); biến `HITECHCLOUD_API_URL` ghi đè. OTE là môi trường thử nghiệm mô phỏng `/details`, `/balance`,
+`/category`, `/order`, `/domain/order`, `/certificate/*`, bật/tắt và tạm ngưng (suspend) VM, không tính tiền;
+tuyến chưa mô phỏng có thể trả `501 ote_not_simulated`.
 Xác thực `Authorization: Bearer`: token cá nhân tạo ở my.hitechcloud.vn → **API & MCP** (đọc từ biến
 `HITECHCLOUD_TOKEN`) hoặc JWT từ `POST /login` (2FA: làm theo phản hồi của máy chủ). 429/503 có
 `Retry-After`, chỉ tự thử lại GET. Luôn hỏi người dùng trước thao tác tốn tiền, phá huỷ hoặc lộ bí mật;

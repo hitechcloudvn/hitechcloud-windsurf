@@ -1,13 +1,13 @@
 ---
 name: hitechcloud-managed-dns-sdk
-description: "Use the official HiTechCloud Managed DNS SDK (repository hitechcloudvn/hitechcloud-managed-dns-sdk; TypeScript, Python, Go, PHP, Java, C#, Ruby, Rust) to call the HiTechCloud Managed DNS API from application code. Authoritative managed DNS: read zones and manage RRsets programmatically with a per-customer API token. Use when the user writes code, scripts or integrations for HiTechCloud Managed DNS, asks which package to install, how to authenticate, or needs an example call in a given language."
+description: "Use the official HiTechCloud Managed DNS SDK (repository hitechcloudvn/hitechcloud-managed-dns-sdk; TypeScript, Python, Go, PHP, Java, C#, Ruby, Rust, Kotlin, Swift, Dart) to call the HiTechCloud Managed DNS API from application code. Authoritative managed DNS: read zones and manage RRsets programmatically with a per-customer API token. Use when the user writes code, scripts or integrations for HiTechCloud Managed DNS, asks which package to install, how to authenticate, or needs an example call in a given language."
 license: MIT
 compatibility: Needs the toolchain of the chosen language and network access to https://dns-api.hitechcloud.vn/api/v1.
 metadata:
   author: HiTechCloud
   version: "0.2.0"
   docs: https://developers.hitechcloud.vn/
-  sdk-version: "0.1.0"
+  sdk-version: "0.2.1"
 ---
 
 # HiTechCloud Managed DNS SDK
@@ -16,7 +16,7 @@ Authoritative managed DNS: read zones and manage RRsets programmatically with a 
 
 | | |
 |---|---|
-| Repository | https://github.com/hitechcloudvn/hitechcloud-managed-dns-sdk (release `v0.1.0`, Go tag `go/v0.1.0`) |
+| Repository | https://github.com/hitechcloudvn/hitechcloud-managed-dns-sdk (release `v0.2.1`, Go tag `go/v0.2.1`) |
 | API base URL | `https://dns-api.hitechcloud.vn/api/v1` |
 | Authentication | `Authorization: Bearer hitechcloud_dns_<43 chars base64url>` |
 | Keys / portal | https://portal-dns.hitechcloud.vn |
@@ -43,20 +43,23 @@ Every option can also be passed to the client constructor. Requests time out aft
 
 ## Install
 
-Packages are built and attached to every [GitHub release](https://github.com/hitechcloudvn/hitechcloud-managed-dns-sdk/releases); PHP packages are on Packagist and Rust crates on crates.io; publishing to npm, PyPI, Maven Central, NuGet and RubyGems is prepared and switches on once those registry tokens are configured.
+Packages are built and attached to every [GitHub release](https://github.com/hitechcloudvn/hitechcloud-managed-dns-sdk/releases); PHP packages are on Packagist, Rust crates on crates.io, Kotlin artifacts on GitHub Packages, and the Swift package is used straight from the git tag; publishing to npm, PyPI, Maven Central, NuGet, RubyGems and pub.dev is prepared and switches on once those registry accounts are configured.
 
 | Language | Install |
 |---|---|
-| TypeScript / JavaScript (Node.js 18+) | `npm install https://github.com/hitechcloudvn/hitechcloud-managed-dns-sdk/releases/download/v0.1.0/hitechcloud-managed-dns-0.1.0.tgz` |
-| Python 3.10+ | `pip install "hitechcloud-managed-dns @ git+https://github.com/hitechcloudvn/hitechcloud-managed-dns-sdk@v0.1.0#subdirectory=python"` |
-| Go 1.21+ | `go get github.com/hitechcloudvn/hitechcloud-managed-dns-sdk/go@v0.1.0` |
+| TypeScript / JavaScript (Node.js 18+) | `npm install https://github.com/hitechcloudvn/hitechcloud-managed-dns-sdk/releases/download/v0.2.1/hitechcloud-managed-dns-0.2.1.tgz` |
+| Python 3.10+ | `pip install "hitechcloud-managed-dns @ git+https://github.com/hitechcloudvn/hitechcloud-managed-dns-sdk@v0.2.1#subdirectory=python"` |
+| Go 1.21+ | `go get github.com/hitechcloudvn/hitechcloud-managed-dns-sdk/go@v0.2.1` |
 | PHP 8.1+ | `composer require hitechcloud/managed-dns-sdk` ([Packagist](https://packagist.org/packages/hitechcloud/managed-dns-sdk)) |
-| Java 17+ | download `hitechcloud-managed-dns-0.1.0.jar` from the release (Maven `vn.hitechcloud:hitechcloud-managed-dns:0.1.0` once published) |
-| C# / .NET 8 | download `HiTechCloud.ManagedDns.0.1.0.nupkg` from the release (`dotnet add package HiTechCloud.ManagedDns` once published) |
-| Ruby 3.1+ | `gem "hitechcloud-managed-dns", git: "https://github.com/hitechcloudvn/hitechcloud-managed-dns-sdk", tag: "v0.1.0", glob: "ruby/*.gemspec"` |
+| Java 17+ | download `hitechcloud-managed-dns-0.2.1.jar` from the release (Maven `vn.hitechcloud:hitechcloud-managed-dns:0.2.1` once published) |
+| C# / .NET 8 | download `HiTechCloud.ManagedDns.0.2.1.nupkg` from the release (`dotnet add package HiTechCloud.ManagedDns` once published) |
+| Ruby 3.1+ | `gem "hitechcloud-managed-dns", git: "https://github.com/hitechcloudvn/hitechcloud-managed-dns-sdk", tag: "v0.2.1", glob: "ruby/*.gemspec"` |
 | Rust (stable) | `cargo add hitechcloud-managed-dns` ([crates.io](https://crates.io/crates/hitechcloud-managed-dns)) |
+| Kotlin (JVM 8+, Android) | `implementation("vn.hitechcloud:hitechcloud-managed-dns-kotlin:0.2.1")` from GitHub Packages ([setup](https://github.com/hitechcloudvn/hitechcloud-managed-dns-sdk/blob/main/kotlin/README.md#install); Maven Central once published) |
+| Swift 5.9+ (iOS 15+, macOS 12+, Linux) | `.package(url: "https://github.com/hitechcloudvn/hitechcloud-managed-dns-sdk.git", from: "0.2.1")`, product `HiTechCloudManagedDns` |
+| Dart 3.3+ / Flutter | `hitechcloud_managed_dns: {git: {url: https://github.com/hitechcloudvn/hitechcloud-managed-dns-sdk.git, path: dart, ref: v0.2.1}}` (`dart pub add hitechcloud_managed_dns` once on pub.dev) |
 
-Registry status was checked on 2026-12-27: Packagist and proxy.golang.org serve this SDK; npm, PyPI, Maven Central, NuGet and RubyGems do not yet, so install from the GitHub release assets (each release also carries `SHA256SUMS`). Re-check the repository README for the current command.
+Registry status was checked on 2026-12-27: Packagist and proxy.golang.org serve this SDK; npm, PyPI, Maven Central, NuGet and RubyGems do not yet, so install from the GitHub release assets (Kotlin from GitHub Packages, which needs a token with `read:packages`; Swift straight from the git tag; Dart from git; each release also carries `SHA256SUMS`). Re-check the repository README for the current command.
 
 ## Examples
 
@@ -140,4 +143,4 @@ Every client also has a generic `request` method for paths the SDK does not wrap
 
 ## Tóm tắt tiếng Việt
 
-SDK chính thức cho HiTechCloud Managed DNS (repo hitechcloudvn/hitechcloud-managed-dns-sdk, 8 ngôn ngữ, bản v0.1.0). Base URL `https://dns-api.hitechcloud.vn/api/v1`, xác thực `Authorization: Bearer hitechcloud_dns_<43 chars base64url>`. PHP cài bằng Composer (Packagist), Go bằng `go get` (proxy.golang.org); npm/PyPI/Maven/NuGet/RubyGems chưa có nên cài từ tệp trong GitHub Release. Không ghi cứng khoá; thử ở OTE/khoá giới hạn trước; lệnh tốn tiền hoặc không hoàn tác phải hỏi người dùng trước.
+SDK chính thức cho HiTechCloud Managed DNS (repo hitechcloudvn/hitechcloud-managed-dns-sdk, 11 ngôn ngữ, thêm Kotlin, Swift, Dart, bản v0.2.1). Base URL `https://dns-api.hitechcloud.vn/api/v1`, xác thực `Authorization: Bearer hitechcloud_dns_<43 chars base64url>`. PHP cài bằng Composer (Packagist), Go bằng `go get` (proxy.golang.org); npm/PyPI/Maven/NuGet/RubyGems chưa có nên cài từ tệp trong GitHub Release; Kotlin từ GitHub Packages, Swift theo tag git, Dart từ git. Không ghi cứng khoá; thử ở OTE/khoá giới hạn trước; lệnh tốn tiền hoặc không hoàn tác phải hỏi người dùng trước.

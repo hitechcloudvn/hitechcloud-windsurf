@@ -1,6 +1,6 @@
 # HiTechCloud Domains & DNS endpoints
 
-Generated from the README of https://github.com/hitechcloudvn/hitechcloud-domain-sdk (v0.1.0). Paths are relative to `https://api.hitechcloud.vn/api`.
+Generated from the README of https://github.com/hitechcloudvn/hitechcloud-domain-sdk (v0.2.0). Paths are relative to `https://api.hitechcloud.vn/api`.
 
 | Group | Method | Path | Description |
 |---|---|---|---|

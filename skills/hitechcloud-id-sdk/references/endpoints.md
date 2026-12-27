@@ -1,6 +1,6 @@
 # HiTechCloud ID (OAuth 2.0 / OpenID Connect) endpoints
 
-Generated from the README of https://github.com/hitechcloudvn/hitechcloud-id-sdk (v0.1.0). Paths are relative to `https://iam.hitechcloud.vn/api/v1/sso/oauth2`.
+Generated from the README of https://github.com/hitechcloudvn/hitechcloud-id-sdk (v0.2.1). Paths are relative to `https://iam.hitechcloud.vn/api/v1/sso/oauth2`.
 
 | Group | Method | Path | Description |
 |---|---|---|---|

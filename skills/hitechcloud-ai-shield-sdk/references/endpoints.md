@@ -1,6 +1,6 @@
 # HiTechCloud AI Shield endpoints
 
-Generated from the README of https://github.com/hitechcloudvn/hitechcloud-ai-shield-sdk (v0.1.0). Paths are relative to `https://ai-shield-api.hitechcloud.vn/v1`.
+Generated from the README of https://github.com/hitechcloudvn/hitechcloud-ai-shield-sdk (v0.2.0). Paths are relative to `https://ai-shield-api.hitechcloud.vn/v1`.
 
 | Group | Method | Path | Description |
 |---|---|---|---|

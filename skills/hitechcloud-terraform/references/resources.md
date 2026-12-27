@@ -1,6 +1,6 @@
 # terraform-provider-hitechcloud resources and data sources
 
-From the README of https://github.com/hitechcloudvn/terraform-provider-hitechcloud at v1.3.0. Per-resource arguments and import IDs: `docs/` in the repository.
+From the README of https://github.com/hitechcloudvn/terraform-provider-hitechcloud at v1.3.0 (unchanged in v1.3.1). Per-resource arguments and import IDs: `docs/` in the repository.
 
 ## Resources
 
