@@ -1,13 +1,13 @@
 ---
 name: hitechcloud-sender-sdk
-description: "Use the official HiTechCloud Sender SDK (repository hitechcloudvn/hitechcloud-sender-sdk; TypeScript, Python, Go, PHP, Java, C#, Ruby, Rust) to call the HiTechCloud Sender API from application code. Transactional and marketing email API (send, analytics, domains, suppressions, webhooks, templates, lists/contacts/campaigns, inbound routing). Use when the user writes code, scripts or integrations for HiTechCloud Sender, asks which package to install, how to authenticate, or needs an example call in a given language."
+description: "Use the official HiTechCloud Sender SDK (repository hitechcloudvn/hitechcloud-sender-sdk; TypeScript, Python, Go, PHP, Java, C#, Ruby, Rust, Kotlin, Swift, Dart) to call the HiTechCloud Sender API from application code. Transactional and marketing email API (send, analytics, domains, suppressions, webhooks, templates, lists/contacts/campaigns, inbound routing). Use when the user writes code, scripts or integrations for HiTechCloud Sender, asks which package to install, how to authenticate, or needs an example call in a given language."
 license: MIT
 compatibility: Needs the toolchain of the chosen language and network access to https://api-sender.hitechcloud.vn/v1.
 metadata:
   author: HiTechCloud
   version: "0.2.0"
   docs: https://developers.hitechcloud.vn/tai-lieu/email-relay
-  sdk-version: "0.1.0"
+  sdk-version: "0.2.0"
 ---
 
 # HiTechCloud Sender SDK
@@ -16,7 +16,7 @@ Transactional and marketing email API (send, analytics, domains, suppressions, w
 
 | | |
 |---|---|
-| Repository | https://github.com/hitechcloudvn/hitechcloud-sender-sdk (release `v0.1.0`, Go tag `go/v0.1.0`) |
+| Repository | https://github.com/hitechcloudvn/hitechcloud-sender-sdk (release `v0.2.0`, Go tag `go/v0.2.0`) |
 | API base URL | `https://api-sender.hitechcloud.vn/v1` |
 | Authentication | `Authorization: Bearer sender_<key_id>.<secret>` |
 | Keys / portal | https://portal-sender.hitechcloud.vn |
@@ -43,20 +43,23 @@ Every option can also be passed to the client constructor. Requests time out aft
 
 ## Install
 
-Packages are built and attached to every [GitHub release](https://github.com/hitechcloudvn/hitechcloud-sender-sdk/releases); PHP packages are on Packagist and Rust crates on crates.io; publishing to npm, PyPI, Maven Central, NuGet and RubyGems is prepared and switches on once those registry tokens are configured.
+Packages are built and attached to every [GitHub release](https://github.com/hitechcloudvn/hitechcloud-sender-sdk/releases); PHP packages are on Packagist, Rust crates on crates.io, Kotlin artifacts on GitHub Packages, and the Swift package is used straight from the git tag; publishing to npm, PyPI, Maven Central, NuGet, RubyGems and pub.dev is prepared and switches on once those registry accounts are configured.
 
 | Language | Install |
 |---|---|
-| TypeScript / JavaScript (Node.js 18+) | `npm install https://github.com/hitechcloudvn/hitechcloud-sender-sdk/releases/download/v0.1.0/hitechcloud-sender-0.1.0.tgz` |
-| Python 3.10+ | `pip install "hitechcloud-sender @ git+https://github.com/hitechcloudvn/hitechcloud-sender-sdk@v0.1.0#subdirectory=python"` |
-| Go 1.21+ | `go get github.com/hitechcloudvn/hitechcloud-sender-sdk/go@v0.1.0` |
+| TypeScript / JavaScript (Node.js 18+) | `npm install https://github.com/hitechcloudvn/hitechcloud-sender-sdk/releases/download/v0.2.0/hitechcloud-sender-0.2.0.tgz` |
+| Python 3.10+ | `pip install "hitechcloud-sender @ git+https://github.com/hitechcloudvn/hitechcloud-sender-sdk@v0.2.0#subdirectory=python"` |
+| Go 1.21+ | `go get github.com/hitechcloudvn/hitechcloud-sender-sdk/go@v0.2.0` |
 | PHP 8.1+ | `composer require hitechcloud/sender-sdk` ([Packagist](https://packagist.org/packages/hitechcloud/sender-sdk)) |
-| Java 17+ | download `hitechcloud-sender-0.1.0.jar` from the release (Maven `vn.hitechcloud:hitechcloud-sender:0.1.0` once published) |
-| C# / .NET 8 | download `HiTechCloud.Sender.0.1.0.nupkg` from the release (`dotnet add package HiTechCloud.Sender` once published) |
-| Ruby 3.1+ | `gem "hitechcloud-sender", git: "https://github.com/hitechcloudvn/hitechcloud-sender-sdk", tag: "v0.1.0", glob: "ruby/*.gemspec"` |
+| Java 17+ | download `hitechcloud-sender-0.2.0.jar` from the release (Maven `vn.hitechcloud:hitechcloud-sender:0.2.0` once published) |
+| C# / .NET 8 | download `HiTechCloud.Sender.0.2.0.nupkg` from the release (`dotnet add package HiTechCloud.Sender` once published) |
+| Ruby 3.1+ | `gem "hitechcloud-sender", git: "https://github.com/hitechcloudvn/hitechcloud-sender-sdk", tag: "v0.2.0", glob: "ruby/*.gemspec"` |
 | Rust (stable) | `cargo add hitechcloud-sender` ([crates.io](https://crates.io/crates/hitechcloud-sender)) |
+| Kotlin (JVM 8+, Android) | `implementation("vn.hitechcloud:hitechcloud-sender-kotlin:0.2.0")` from GitHub Packages ([setup](https://github.com/hitechcloudvn/hitechcloud-sender-sdk/blob/main/kotlin/README.md#install); Maven Central once published) |
+| Swift 5.9+ (iOS 15+, macOS 12+, Linux) | `.package(url: "https://github.com/hitechcloudvn/hitechcloud-sender-sdk.git", from: "0.2.0")`, product `HiTechCloudSender` |
+| Dart 3.3+ / Flutter | `hitechcloud_sender: {git: {url: https://github.com/hitechcloudvn/hitechcloud-sender-sdk.git, path: dart, ref: v0.2.0}}` (`dart pub add hitechcloud_sender` once on pub.dev) |
 
-Registry status was checked on 2026-12-27: Packagist and proxy.golang.org serve this SDK; npm, PyPI, Maven Central, NuGet and RubyGems do not yet, so install from the GitHub release assets (each release also carries `SHA256SUMS`). Re-check the repository README for the current command.
+Registry status was checked on 2026-12-27: Packagist and proxy.golang.org serve this SDK; npm, PyPI, Maven Central, NuGet and RubyGems do not yet, so install from the GitHub release assets (Kotlin from GitHub Packages, which needs a token with `read:packages`; Swift straight from the git tag; Dart from git; each release also carries `SHA256SUMS`). Re-check the repository README for the current command.
 
 ## Examples
 
@@ -144,4 +147,4 @@ This product sends webhooks. Verify them as described in the repository README (
 
 ## Tóm tắt tiếng Việt
 
-SDK chính thức cho HiTechCloud Sender (repo hitechcloudvn/hitechcloud-sender-sdk, 8 ngôn ngữ, bản v0.1.0). Base URL `https://api-sender.hitechcloud.vn/v1`, xác thực `Authorization: Bearer sender_<key_id>.<secret>`. PHP cài bằng Composer (Packagist), Go bằng `go get` (proxy.golang.org); npm/PyPI/Maven/NuGet/RubyGems chưa có nên cài từ tệp trong GitHub Release. Không ghi cứng khoá; thử ở OTE/khoá giới hạn trước; lệnh tốn tiền hoặc không hoàn tác phải hỏi người dùng trước.
+SDK chính thức cho HiTechCloud Sender (repo hitechcloudvn/hitechcloud-sender-sdk, 11 ngôn ngữ, thêm Kotlin, Swift, Dart, bản v0.2.0). Base URL `https://api-sender.hitechcloud.vn/v1`, xác thực `Authorization: Bearer sender_<key_id>.<secret>`. PHP cài bằng Composer (Packagist), Go bằng `go get` (proxy.golang.org); npm/PyPI/Maven/NuGet/RubyGems chưa có nên cài từ tệp trong GitHub Release; Kotlin từ GitHub Packages, Swift theo tag git, Dart từ git. Không ghi cứng khoá; thử ở OTE/khoá giới hạn trước; lệnh tốn tiền hoặc không hoàn tác phải hỏi người dùng trước.

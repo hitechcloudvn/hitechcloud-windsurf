@@ -1,6 +1,6 @@
 # HiTechCloud Pay Connect endpoints
 
-Generated from the README of https://github.com/hitechcloudvn/hitechcloud-payconnect-sdk (v0.1.0). Paths are relative to `https://payconnect-api.hitechcloud.vn/v1`.
+Generated from the README of https://github.com/hitechcloudvn/hitechcloud-payconnect-sdk (v0.2.1). Paths are relative to `https://payconnect-api.hitechcloud.vn/v1`.
 
 | Group | Method | Path | Description |
 |---|---|---|---|

@@ -1,13 +1,13 @@
 ---
 name: hitechcloud-pki-sdk
-description: "Use the official HiTechCloud Private PKI — Public Repository SDK (repository hitechcloudvn/hitechcloud-pki-sdk; TypeScript, Python, Go, PHP, Java, C#, Ruby, Rust) to call the HiTechCloud Private PKI — Public Repository API from application code. Public, unauthenticated repository of each customer CA: root/issuing certificates, chain, CRLs and OCSP responder. Use when the user writes code, scripts or integrations for HiTechCloud Private PKI — Public Repository, asks which package to install, how to authenticate, or needs an example call in a given language."
+description: "Use the official HiTechCloud Private PKI — Public Repository SDK (repository hitechcloudvn/hitechcloud-pki-sdk; TypeScript, Python, Go, PHP, Java, C#, Ruby, Rust, Kotlin, Swift, Dart) to call the HiTechCloud Private PKI — Public Repository API from application code. Public, unauthenticated repository of each customer CA: root/issuing certificates, chain, CRLs and OCSP responder. Use when the user writes code, scripts or integrations for HiTechCloud Private PKI — Public Repository, asks which package to install, how to authenticate, or needs an example call in a given language."
 license: MIT
 compatibility: Needs the toolchain of the chosen language and network access to https://pki-repo.hitechcloud.vn.
 metadata:
   author: HiTechCloud
   version: "0.2.0"
   docs: https://developers.hitechcloud.vn/sdk
-  sdk-version: "0.1.0"
+  sdk-version: "0.2.1"
 ---
 
 # HiTechCloud Private PKI — Public Repository SDK
@@ -16,7 +16,7 @@ Public, unauthenticated repository of each customer CA: root/issuing certificate
 
 | | |
 |---|---|
-| Repository | https://github.com/hitechcloudvn/hitechcloud-pki-sdk (release `v0.1.0`, Go tag `go/v0.1.0`) |
+| Repository | https://github.com/hitechcloudvn/hitechcloud-pki-sdk (release `v0.2.1`, Go tag `go/v0.2.1`) |
 | API base URL | `https://pki-repo.hitechcloud.vn` |
 | Authentication | `None (public endpoints)` |
 | Keys / portal | https://pki.hitechcloud.vn |
@@ -42,20 +42,23 @@ Every option can also be passed to the client constructor. Requests time out aft
 
 ## Install
 
-Packages are built and attached to every [GitHub release](https://github.com/hitechcloudvn/hitechcloud-pki-sdk/releases); PHP packages are on Packagist (this Rust crate is not on crates.io yet); publishing to npm, PyPI, Maven Central, NuGet and RubyGems is prepared and switches on once those registry tokens are configured.
+Packages are built and attached to every [GitHub release](https://github.com/hitechcloudvn/hitechcloud-pki-sdk/releases); PHP packages are on Packagist, Rust crates on crates.io, Kotlin artifacts on GitHub Packages, and the Swift package is used straight from the git tag; publishing to npm, PyPI, Maven Central, NuGet, RubyGems and pub.dev is prepared and switches on once those registry accounts are configured.
 
 | Language | Install |
 |---|---|
-| TypeScript / JavaScript (Node.js 18+) | `npm install https://github.com/hitechcloudvn/hitechcloud-pki-sdk/releases/download/v0.1.0/hitechcloud-pki-0.1.0.tgz` |
-| Python 3.10+ | `pip install "hitechcloud-pki @ git+https://github.com/hitechcloudvn/hitechcloud-pki-sdk@v0.1.0#subdirectory=python"` |
-| Go 1.21+ | `go get github.com/hitechcloudvn/hitechcloud-pki-sdk/go@v0.1.0` |
+| TypeScript / JavaScript (Node.js 18+) | `npm install https://github.com/hitechcloudvn/hitechcloud-pki-sdk/releases/download/v0.2.1/hitechcloud-pki-0.2.1.tgz` |
+| Python 3.10+ | `pip install "hitechcloud-pki @ git+https://github.com/hitechcloudvn/hitechcloud-pki-sdk@v0.2.1#subdirectory=python"` |
+| Go 1.21+ | `go get github.com/hitechcloudvn/hitechcloud-pki-sdk/go@v0.2.1` |
 | PHP 8.1+ | `composer require hitechcloud/pki-sdk` ([Packagist](https://packagist.org/packages/hitechcloud/pki-sdk)) |
-| Java 17+ | download `hitechcloud-pki-0.1.0.jar` from the release (Maven `vn.hitechcloud:hitechcloud-pki:0.1.0` once published) |
-| C# / .NET 8 | download `HiTechCloud.Pki.0.1.0.nupkg` from the release (`dotnet add package HiTechCloud.Pki` once published) |
-| Ruby 3.1+ | `gem "hitechcloud-pki", git: "https://github.com/hitechcloudvn/hitechcloud-pki-sdk", tag: "v0.1.0", glob: "ruby/*.gemspec"` |
-| Rust (stable) | `cargo add hitechcloud-pki --git https://github.com/hitechcloudvn/hitechcloud-pki-sdk --tag v0.1.0` (not on crates.io yet; the `.crate` file is also attached to the release) |
+| Java 17+ | download `hitechcloud-pki-0.2.1.jar` from the release (Maven `vn.hitechcloud:hitechcloud-pki:0.2.1` once published) |
+| C# / .NET 8 | download `HiTechCloud.Pki.0.2.1.nupkg` from the release (`dotnet add package HiTechCloud.Pki` once published) |
+| Ruby 3.1+ | `gem "hitechcloud-pki", git: "https://github.com/hitechcloudvn/hitechcloud-pki-sdk", tag: "v0.2.1", glob: "ruby/*.gemspec"` |
+| Rust (stable) | `cargo add hitechcloud-pki --git https://github.com/hitechcloudvn/hitechcloud-pki-sdk --tag v0.2.1` (not on crates.io yet; the `.crate` file is also attached to the release) |
+| Kotlin (JVM 8+, Android) | `implementation("vn.hitechcloud:hitechcloud-pki-kotlin:0.2.1")` from GitHub Packages ([setup](https://github.com/hitechcloudvn/hitechcloud-pki-sdk/blob/main/kotlin/README.md#install); Maven Central once published) |
+| Swift 5.9+ (iOS 15+, macOS 12+, Linux) | `.package(url: "https://github.com/hitechcloudvn/hitechcloud-pki-sdk.git", from: "0.2.1")`, product `HiTechCloudPki` |
+| Dart 3.3+ / Flutter | `hitechcloud_pki: {git: {url: https://github.com/hitechcloudvn/hitechcloud-pki-sdk.git, path: dart, ref: v0.2.1}}` (`dart pub add hitechcloud_pki` once on pub.dev) |
 
-Registry status was checked on 2026-12-27: Packagist and proxy.golang.org serve this SDK; npm, PyPI, Maven Central, NuGet and RubyGems do not yet, so install from the GitHub release assets (each release also carries `SHA256SUMS`). Re-check the repository README for the current command.
+Registry status was checked on 2026-12-27: Packagist and proxy.golang.org serve this SDK; npm, PyPI, Maven Central, NuGet and RubyGems do not yet, so install from the GitHub release assets (Kotlin from GitHub Packages, which needs a token with `read:packages`; Swift straight from the git tag; Dart from git; each release also carries `SHA256SUMS`). Re-check the repository README for the current command.
 
 ## Examples
 
@@ -134,4 +137,4 @@ Every client also has a generic `request` method for paths the SDK does not wrap
 
 ## Tóm tắt tiếng Việt
 
-SDK chính thức cho HiTechCloud Private PKI — Public Repository (repo hitechcloudvn/hitechcloud-pki-sdk, 8 ngôn ngữ, bản v0.1.0). Base URL `https://pki-repo.hitechcloud.vn`, xác thực `None (public endpoints)`. PHP cài bằng Composer (Packagist), Go bằng `go get` (proxy.golang.org); npm/PyPI/Maven/NuGet/RubyGems chưa có nên cài từ tệp trong GitHub Release. Không ghi cứng khoá; thử ở OTE/khoá giới hạn trước; lệnh tốn tiền hoặc không hoàn tác phải hỏi người dùng trước.
+SDK chính thức cho HiTechCloud Private PKI — Public Repository (repo hitechcloudvn/hitechcloud-pki-sdk, 11 ngôn ngữ, thêm Kotlin, Swift, Dart, bản v0.2.1). Base URL `https://pki-repo.hitechcloud.vn`, xác thực `None (public endpoints)`. PHP cài bằng Composer (Packagist), Go bằng `go get` (proxy.golang.org); npm/PyPI/Maven/NuGet/RubyGems chưa có nên cài từ tệp trong GitHub Release; Kotlin từ GitHub Packages, Swift theo tag git, Dart từ git. Không ghi cứng khoá; thử ở OTE/khoá giới hạn trước; lệnh tốn tiền hoặc không hoàn tác phải hỏi người dùng trước.

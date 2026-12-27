@@ -5,15 +5,17 @@ license: MIT
 compatibility: Needs the hitechcloud CLI installed (see the repository README) and network access to the HiTechCloud User API.
 metadata:
   author: HiTechCloud
-  version: "0.2.0"
-  cli-version: "0.2.1"
+  version: "0.3.0"
+  cli-version: "0.3.0"
   docs: https://developers.hitechcloud.vn/cli
 ---
 
 # HiTechCloud CLI
 
 The CLI is published at https://github.com/hitechcloudvn/hitechcloud-cli (docs:
-https://developers.hitechcloud.vn/cli). The command is `hitechcloud`.
+https://developers.hitechcloud.vn/cli). The command is `hitechcloud`. It is not the server-side
+`hitechcloudcli` command of HiTechCloud Panel (licence activation and server tasks): for that, use the
+hitechcloud-panel skill.
 
 ## First steps
 
@@ -66,7 +68,7 @@ access token from that variable instead. See the hitechcloud-ai-clients skill fo
 
 ## Tóm tắt tiếng Việt
 
-CLI `hitechcloud` (repo hitechcloudvn/hitechcloud-cli, v0.2.1). Cài: `brew install hitechcloudvn/tap/hitechcloud-cli`, `go install ...@latest` hoặc tải bản phát hành kèm checksums.txt. `hitechcloud mcp install <client>` nối trợ lý AI (19 client). Kiểm bằng `hitechcloud version`, xem lệnh bằng
+CLI `hitechcloud` (repo hitechcloudvn/hitechcloud-cli, v0.3.0; khác lệnh `hitechcloudcli` trên máy chủ HiTechCloud Panel, xem skill hitechcloud-panel). Cài: `brew install hitechcloudvn/tap/hitechcloud-cli`, `go install ...@latest` hoặc tải bản phát hành kèm checksums.txt. `hitechcloud mcp install <client>` nối trợ lý AI (19 client). Kiểm bằng `hitechcloud version`, xem lệnh bằng
 `hitechcloud --help` (tin vào help hơn tệp này). Đăng nhập mặc định bằng token cá nhân tạo ở
 my.hitechcloud.vn → **API & MCP** (`hitechcloud login`); CI dùng biến `HITECHCLOUD_TOKEN`. Base URL đặt
 bằng preset hoặc `HITECHCLOUD_API_URL` (production `https://api.hitechcloud.vn/api`). Lệnh tốn tiền/phá huỷ:

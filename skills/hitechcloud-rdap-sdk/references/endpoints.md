@@ -1,6 +1,6 @@
 # HiTechCloud RDAP endpoints
 
-Generated from the README of https://github.com/hitechcloudvn/hitechcloud-rdap-sdk (v0.1.0). Paths are relative to `https://rdap.hitechcloud.vn`.
+Generated from the README of https://github.com/hitechcloudvn/hitechcloud-rdap-sdk (v0.2.1). Paths are relative to `https://rdap.hitechcloud.vn`.
 
 | Group | Method | Path | Description |
 |---|---|---|---|

@@ -1,6 +1,6 @@
 # HiTechCloud Status Page endpoints
 
-Generated from the README of https://github.com/hitechcloudvn/hitechcloud-status-page-sdk (v0.1.0). Paths are relative to `https://status-page.hitechcloud.vn`.
+Generated from the README of https://github.com/hitechcloudvn/hitechcloud-status-page-sdk (v0.2.1). Paths are relative to `https://status-page.hitechcloud.vn`.
 
 | Group | Method | Path | Description |
 |---|---|---|---|

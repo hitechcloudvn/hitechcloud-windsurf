@@ -1,6 +1,6 @@
 # HiTechCloud eInvoice Connect endpoints
 
-Generated from the README of https://github.com/hitechcloudvn/hitechcloud-einvoice-sdk (v0.1.0). Paths are relative to `https://einvoice-connect-api.hitechcloud.vn/api/v1`.
+Generated from the README of https://github.com/hitechcloudvn/hitechcloud-einvoice-sdk (v0.2.0). Paths are relative to `https://einvoice-connect-api.hitechcloud.vn/api/v1`.
 
 | Group | Method | Path | Description |
 |---|---|---|---|

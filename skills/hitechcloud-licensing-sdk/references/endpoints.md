@@ -1,6 +1,6 @@
 # HiTechCloud Licensing (ELMS) endpoints
 
-Generated from the README of https://github.com/hitechcloudvn/hitechcloud-licensing-sdk (v0.1.0). Paths are relative to `https://licensing.hitechcloud.vn/api`.
+Generated from the README of https://github.com/hitechcloudvn/hitechcloud-licensing-sdk (v0.2.1). Paths are relative to `https://licensing.hitechcloud.vn/api`.
 
 | Group | Method | Path | Description |
 |---|---|---|---|

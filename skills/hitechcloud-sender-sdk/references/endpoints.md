@@ -1,6 +1,6 @@
 # HiTechCloud Sender endpoints
 
-Generated from the README of https://github.com/hitechcloudvn/hitechcloud-sender-sdk (v0.1.0). Paths are relative to `https://api-sender.hitechcloud.vn/v1`.
+Generated from the README of https://github.com/hitechcloudvn/hitechcloud-sender-sdk (v0.2.0). Paths are relative to `https://api-sender.hitechcloud.vn/v1`.
 
 | Group | Method | Path | Description |
 |---|---|---|---|

@@ -1,6 +1,6 @@
 # HiTechCloud PDP Suite — Consent API endpoints
 
-Generated from the README of https://github.com/hitechcloudvn/hitechcloud-pdp-sdk (v0.1.0). Paths are relative to `https://pdp-consent.hitechcloud.vn/v1`.
+Generated from the README of https://github.com/hitechcloudvn/hitechcloud-pdp-sdk (v0.2.1). Paths are relative to `https://pdp-consent.hitechcloud.vn/v1`.
 
 | Group | Method | Path | Description |
 |---|---|---|---|

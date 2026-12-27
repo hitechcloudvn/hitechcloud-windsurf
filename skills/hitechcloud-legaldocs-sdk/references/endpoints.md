@@ -1,6 +1,6 @@
 # HiTechCloud Legal Docs endpoints
 
-Generated from the README of https://github.com/hitechcloudvn/hitechcloud-legaldocs-sdk (v0.1.0). Paths are relative to `https://legaldocs-public.hitechcloud.vn/v1/open`.
+Generated from the README of https://github.com/hitechcloudvn/hitechcloud-legaldocs-sdk (v0.2.1). Paths are relative to `https://legaldocs-public.hitechcloud.vn/v1/open`.
 
 | Group | Method | Path | Description |
 |---|---|---|---|

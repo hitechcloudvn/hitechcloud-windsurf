@@ -1,20 +1,20 @@
 ---
 name: hitechcloud-terraform
-description: Manage HiTechCloud infrastructure as code with the official Terraform / OpenTofu provider hitechcloudvn/hitechcloud v1.3 (repository hitechcloudvn/terraform-provider-hitechcloud, built on the official Go SDK) - order cloud, dedicated, GPU, storage, hosting, licenses, domains and SSL, manage VMs, DNS, S3, rDNS, tickets, and read account data. Use when the user writes or reviews Terraform/OpenTofu code for HiTechCloud, tests in the OTE sandbox, imports existing resources, or asks how to install and authenticate the provider.
+description: Manage HiTechCloud infrastructure as code with the official Terraform / OpenTofu provider hitechcloudvn/hitechcloud v1.3.1, GPG-signed releases (repository hitechcloudvn/terraform-provider-hitechcloud, built on the official Go SDK) - order cloud, dedicated, GPU, storage, hosting, licenses, domains and SSL, manage VMs, DNS, S3, rDNS, tickets, and read account data. Use when the user writes or reviews Terraform/OpenTofu code for HiTechCloud, tests in the OTE sandbox, imports existing resources, or asks how to install and authenticate the provider.
 license: MIT
 compatibility: Terraform 1.0+ or OpenTofu, network access to the HiTechCloud User API, and a HiTechCloud personal access token (hbuat_).
 metadata:
   author: HiTechCloud
-  version: "0.2.0"
+  version: "0.3.0"
   docs: https://github.com/hitechcloudvn/terraform-provider-hitechcloud
-  provider-version: "1.3.0"
+  provider-version: "1.3.1"
 ---
 
 # HiTechCloud Terraform provider
 
 | | |
 |---|---|
-| Repository | https://github.com/hitechcloudvn/terraform-provider-hitechcloud (release `v1.3.0`) |
+| Repository | https://github.com/hitechcloudvn/terraform-provider-hitechcloud (release `v1.3.1`, signed) |
 | Source address | `hitechcloudvn/hitechcloud`, version `~> 1.3` (Plugin Framework, protocol 6) |
 | Engine | every call goes through the official Go SDK `github.com/hitechcloudvn/hitechcloud-sdk/sdk/go/v2` v2.1.0 |
 | API | User API `https://api.hitechcloud.vn/api`; sandbox OTE `https://ote.hitechcloud.vn/api` |
@@ -25,14 +25,18 @@ hitechcloud-registrar-sdk skills).
 
 ## Install
 
-The provider is not on registry.terraform.io or the OpenTofu registry yet (registry signing is pending).
-Install from the GitHub release:
+The provider is not on registry.terraform.io or the OpenTofu registry yet. Since v1.3.1 every release
+is GPG-signed the way the Terraform Registry expects. Install from the GitHub release:
 
-1. Download `terraform-provider-hitechcloud_1.3.0_<os>_<arch>.zip` (linux/darwin amd64+arm64,
-   windows/amd64) and `terraform-provider-hitechcloud_1.3.0_SHA256SUMS` from
-   https://github.com/hitechcloudvn/terraform-provider-hitechcloud/releases/tag/v1.3.0 and verify.
-2. Unzip into a filesystem mirror, for example
-   `~/.terraform.d/plugins/registry.terraform.io/hitechcloudvn/hitechcloud/1.3.0/<os>_<arch>/`, or build
+1. Download `terraform-provider-hitechcloud_1.3.1_<os>_<arch>.zip` (linux/darwin amd64+arm64,
+   windows/amd64), `terraform-provider-hitechcloud_1.3.1_SHA256SUMS` and
+   `terraform-provider-hitechcloud_1.3.1_SHA256SUMS.sig` from
+   https://github.com/hitechcloudvn/terraform-provider-hitechcloud/releases/tag/v1.3.1.
+2. Verify: `gpg --verify terraform-provider-hitechcloud_1.3.1_SHA256SUMS.sig terraform-provider-hitechcloud_1.3.1_SHA256SUMS`
+   (signing key fingerprint `1CA3844693B18FA2FEABBC622F780BEC94499FD2`, published in the repository
+   README), then `sha256sum -c --ignore-missing terraform-provider-hitechcloud_1.3.1_SHA256SUMS`.
+3. Unzip into a filesystem mirror, for example
+   `~/.terraform.d/plugins/registry.terraform.io/hitechcloudvn/hitechcloud/1.3.1/<os>_<arch>/`, or build
    from source with `make install`. For development a `dev_overrides` block in `~/.terraformrc` also works.
 
 ```terraform
@@ -104,8 +108,8 @@ Import existing objects with composite IDs, for example
 
 ## Tóm tắt tiếng Việt
 
-Provider Terraform/OpenTofu `hitechcloudvn/hitechcloud` v1.3.0 (dựa trên SDK Go chính thức v2.1.0; 47
-resource, 61 data source, có resource đặt mua dịch vụ). Chưa lên Terraform/OpenTofu Registry (chờ ký):
-tải zip từ GitHub Release, kiểm SHA256SUMS, đặt vào filesystem mirror. Xác thực `HITECHCLOUD_TOKEN`
+Provider Terraform/OpenTofu `hitechcloudvn/hitechcloud` v1.3.1, bản phát hành có ký GPG (dựa trên SDK Go chính thức v2.1.0; 47
+resource, 61 data source, có resource đặt mua dịch vụ). Chưa lên Terraform/OpenTofu Registry:
+tải zip từ GitHub Release, kiểm chữ ký `SHA256SUMS.sig` và SHA256SUMS, đặt vào filesystem mirror. Xác thực `HITECHCLOUD_TOKEN`
 (hbuat_); thử với `ote = true` (không tính tiền). Resource đặt mua tạo hoá đơn thật trên production;
 destroy chỉ gửi yêu cầu huỷ. Luôn `plan` và chờ người dùng duyệt trước khi `apply`/`destroy`.

@@ -1,6 +1,6 @@
 # HiTechCloud Managed DNS endpoints
 
-Generated from the README of https://github.com/hitechcloudvn/hitechcloud-managed-dns-sdk (v0.1.0). Paths are relative to `https://dns-api.hitechcloud.vn/api/v1`.
+Generated from the README of https://github.com/hitechcloudvn/hitechcloud-managed-dns-sdk (v0.2.1). Paths are relative to `https://dns-api.hitechcloud.vn/api/v1`.
 
 | Group | Method | Path | Description |
 |---|---|---|---|

@@ -1,11 +1,11 @@
 ---
 name: hitechcloud-ecosystem
-description: Map of everything HiTechCloud publishes for developers and AI agents - APIs and base URLs, MCP servers, the core SDK and 24 product SDKs, Laravel/Rust/Go integrations, webhooks, reseller modules, Terraform, CLI, AI client plugins, HiTechCloud Mail - with which skill, repository and package to use. Use first when the user asks what HiTechCloud offers for developers, which SDK or repository fits a task, where a package is published, or when no other HiTechCloud skill clearly matches.
+description: Map of everything HiTechCloud publishes for developers and AI agents - APIs and base URLs, MCP servers, the core SDK and 24 product SDKs, Laravel/Rust/Go integrations, webhooks, reseller modules, Terraform, CLI, AI client plugins, HiTechCloud Mail, HiTechCloud Panel - with which skill, repository and package to use. Use first when the user asks what HiTechCloud offers for developers, which SDK or repository fits a task, where a package is published, or when no other HiTechCloud skill clearly matches.
 license: MIT
 compatibility: Reference only; no network access needed. Machine-readable data is in catalogue.json and llms.txt at the root of hitechcloudvn/hitechcloud-skills.
 metadata:
   author: HiTechCloud
-  version: "0.2.0"
+  version: "0.3.0"
   docs: https://developers.hitechcloud.vn
 ---
 
@@ -16,7 +16,7 @@ metadata:
 | What | URL | Auth |
 |---|---|---|
 | User API (production) | `https://api.hitechcloud.vn/api` | `Authorization: Bearer hbuat_...` personal access token (my.hitechcloud.vn → API & MCP) |
-| User API sandbox (OTE) | `https://ote.hitechcloud.vn/api` | OTE token; simulated services, safe for tests |
+| User API sandbox (OTE) | `https://ote.hitechcloud.vn/api` | OTE token; simulates account, catalogue, orders, domain orders, certificates and VM power/suspend; bills nothing |
 | Customer MCP | `https://mcp.hitechcloud.vn/mcp` | OAuth 2.1 or personal access token, scopes |
 | AI Gateway (OpenAI-compatible) | `https://ai-hub.hitechcloud.vn/gateway/v1` | AI Hub key `sk-...` |
 | Docs | `https://developers.hitechcloud.vn` | |
@@ -41,9 +41,10 @@ the matching `hitechcloud-<product>-sdk` skill lists them.
 | Rust (axum, actix-web) / Go (net/http, Gin, Echo, Fiber) | hitechcloud-rust-core, hitechcloud-go-core |
 | Receive webhooks | hitechcloud-webhooks |
 | Resell HiTechCloud from WHMCS, HostBill, FOSSBilling, Paymenter, Blesta, ClientExec, BILLmanager | hitechcloud-reseller |
-| Infrastructure as code | hitechcloud-terraform |
+| Infrastructure as code (provider v1.3.1, signed releases) | hitechcloud-terraform |
 | Terminal and CI | hitechcloud-cli |
 | Email client and its local MCP | hitechcloud-mail |
+| Hosting control panel for your own Linux server: plans, licence, signed downloads | hitechcloud-panel |
 
 ## Where packages live (checked 2026-12-27)
 
@@ -55,7 +56,8 @@ the matching `hitechcloud-<product>-sdk` skill lists them.
 4. **Homebrew**: `brew install hitechcloudvn/tap/hitechcloud-cli`,
    `brew install --cask hitechcloudvn/tap/hitechcloud-mail`.
 5. **GitHub Releases**: every repository attaches built packages (tgz, whl, jar, nupkg, gem, crate, zip)
-   plus SHA256SUMS. npm, PyPI, NuGet, RubyGems, Maven Central and the Terraform Registry do not carry
+   plus SHA256SUMS. HiTechCloud Panel builds are in hitechcloudvn/hitechcloud-panel-releases with
+   `SHA256SUMS` signed by GPG key `9A8B5A338EF9F1E58AD25368B005666BC054D302`. npm, PyPI, NuGet, RubyGems, Maven Central and the Terraform Registry do not carry
    HiTechCloud packages yet; install from the release or git.
 
 Per-repository table with package names and status: [references/catalogue.md](references/catalogue.md).
@@ -73,6 +75,6 @@ https://github.com/hitechcloudvn/hitechcloud-skills.
 
 Bản đồ hệ sinh thái nhà phát triển HiTechCloud: base URL (User API `https://api.hitechcloud.vn/api`,
 OTE `https://ote.hitechcloud.vn/api`, MCP khách `https://mcp.hitechcloud.vn/mcp`, AI Gateway tương thích
-OpenAI), bảng chọn skill theo việc, và nơi phát hành gói (Packagist, Go proxy, crates.io, Homebrew,
+OpenAI), bảng chọn skill theo việc (thêm hitechcloud-panel cho HiTechCloud Panel), và nơi phát hành gói (Packagist, Go proxy, crates.io, Homebrew,
 GitHub Releases; npm/PyPI/NuGet/RubyGems/Maven/Terraform Registry chưa có). Dữ liệu máy đọc:
 `catalogue.json` và `llms.txt` trong repo hitechcloud-skills.
