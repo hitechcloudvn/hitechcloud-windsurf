@@ -1,0 +1,6 @@
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "SHA-256 digests of the vendored skill files (not secrets)"
+paths = ['''(^|/)skills\.lock$''']
