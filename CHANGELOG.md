@@ -6,6 +6,14 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [0.2.0] - 2026-12-27
+
+### Changed
+
+1. Skills re-vendored from hitechcloud-skills v0.2.1: 51 skills (was 9), adding the ecosystem map,
+   core and product SDKs, Laravel/Rust/Go/webhooks, reseller modules, Terraform, CLI, HiTechCloud Mail,
+   AI client plugins and staff MCP rules; Terraform provider v1.3.0.
+
 ## [0.1.0] - 2026-12-27
 
 ### Added
@@ -20,5 +28,6 @@ All notable changes to this project are documented here. The format follows
 4. CI: manifest and configuration checks, Agent Skills validator, gitleaks and public-content scan; release
    workflow.
 
-[Unreleased]: https://github.com/hitechcloudvn/hitechcloud-windsurf/compare/v0.1.0...HEAD
+[Unreleased]: https://github.com/hitechcloudvn/hitechcloud-windsurf/compare/v0.2.0...HEAD
+[0.2.0]: https://github.com/hitechcloudvn/hitechcloud-windsurf/compare/v0.1.0...v0.2.0
 [0.1.0]: https://github.com/hitechcloudvn/hitechcloud-windsurf/releases/tag/v0.1.0

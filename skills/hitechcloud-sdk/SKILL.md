@@ -1,12 +1,13 @@
 ---
 name: hitechcloud-sdk
-description: Pick and use the official HiTechCloud User API SDK for a given programming language (Python, Node.js/TypeScript, PHP, Go, Java, C#, Ruby, Rust and more) from the hitechcloudvn/hitechcloud-sdk repository. Use when the user is writing an application, integration or script against the HiTechCloud User API and wants typed client code instead of raw HTTP, or asks which package to install.
+description: Pick and use the official HiTechCloud User API SDK (hitechcloud-sdk v2.1.0) for a given programming language (Python, Node.js/TypeScript, PHP, Go, Java, C#, Ruby, Rust and more) from the hitechcloudvn/hitechcloud-sdk repository. Use when the user is writing an application, integration or script against the HiTechCloud User API and wants typed client code instead of raw HTTP, or asks which package to install.
 license: MIT
 compatibility: Needs the language toolchain the user chose and network access to the HiTechCloud User API.
 metadata:
   author: HiTechCloud
-  version: "0.1.0"
+  version: "0.2.0"
   docs: https://developers.hitechcloud.vn/sdk
+  sdk-version: "2.1.0"
 ---
 
 # HiTechCloud SDKs
@@ -17,13 +18,66 @@ Source, examples and `openapi.json`: https://github.com/hitechcloudvn/hitechclou
 
 ## How to choose
 
-1. Use the language of the user's project. If none, suggest Python for scripts and Node.js/TypeScript
-   for web backends.
-2. Check the SDK's README in the repository for the current install command and client constructor.
-   Package availability in public registries can lag behind the repository; if a package is not
-   published yet, install from the repository path described in its README.
-3. If no SDK fits, call the REST API directly (see the hitechcloud-user-api skill) or generate a client
-   from `openapi.json` (remove the `/api` path prefix so paths match the base URLs below).
+1. Whole User API (every group, email/password login with 2FA, refresh tokens, pagination helper):
+   use **hitechcloud-sdk** (this skill). One product only (Compute, GPU, Storage, Domains, Sender, AI
+   Gateway, Registrar...): use the product SDK skill `hitechcloud-<product>-sdk`; the
+   hitechcloud-ecosystem skill lists them all.
+2. Use the language of the user's project. If none, suggest Python for scripts and TypeScript for web
+   backends. Laravel apps: hitechcloud-laravel skill. Terraform: hitechcloud-terraform skill.
+3. If no SDK fits, call the REST API directly (hitechcloud-user-api skill) or generate a client from
+   `openapi.json` in the repository (remove the `/api` path prefix so paths match the base URLs below).
+
+## Install (checked on 2026-12-27)
+
+| Language | Command | Status |
+|---|---|---|
+| PHP 8.1+ | `composer require hitechcloud/sdk:^2.1` | on Packagist (v2.1.0) |
+| Go | `go get github.com/hitechcloudvn/hitechcloud-sdk/sdk/go/v2@v2.1.0` | on proxy.golang.org |
+| Rust | `cargo add hitechcloud-sdk` (`features = ["blocking"]` for a sync client) | on crates.io (2.1.0) |
+| TypeScript / Node.js | `git clone --depth 1 -b v2.1.0 https://github.com/hitechcloudvn/hitechcloud-sdk && npm install ./hitechcloud-sdk/sdk/nodejs` | npm registry: not yet |
+| Python 3.10+ | `pip install "hitechcloud-sdk @ git+https://github.com/hitechcloudvn/hitechcloud-sdk@v2.1.0#subdirectory=sdk/python"` | PyPI: not yet |
+| Java, C#, Ruby, Kotlin, Swift and 12 more | build from the folder under `sdk/` (see [references/languages.md](references/languages.md)) | Maven Central / NuGet / RubyGems: not yet |
+
+The repository README shows `npm install hitechcloud-sdk` and `pip install hitechcloud-sdk`; those
+names are reserved for the coming registry release. Check the registry before relying on them.
+
+## Quick start
+
+```python
+from hitechcloud import HiTechCloud
+
+client = HiTechCloud()  # reads HITECHCLOUD_API_URL and HITECHCLOUD_TOKEN
+print(client.billing.get_balance())
+for ticket in client.paginate("/tickets", "tickets", per_page=50):
+    print(ticket["subject"])
+```
+
+```ts
+import { HiTechCloud } from "hitechcloud-sdk";
+
+const client = new HiTechCloud(); // reads HITECHCLOUD_API_URL and HITECHCLOUD_TOKEN
+const { services } = await client.services.list();
+```
+
+```go
+client, err := hitechcloud.NewClient() // reads HITECHCLOUD_API_URL and HITECHCLOUD_TOKEN
+details, err := client.Users.GetDetails()
+```
+
+```php
+$client = new HiTechCloud\SDK\HiTechCloud(); // reads HITECHCLOUD_API_URL and HITECHCLOUD_TOKEN
+$services = $client->services->list();
+```
+
+```rust
+let client = hitechcloud_sdk::HiTechCloud::new()?; // reads HITECHCLOUD_API_URL and HITECHCLOUD_TOKEN
+let details = client.users.get_details().await?;
+```
+
+Sandbox: base URL preset `ote` (`https://ote.hitechcloud.vn/api`) with your own OTE token or the public
+demo account published in the repository README. Email/password login: set `HITECHCLOUD_USERNAME` /
+`HITECHCLOUD_PASSWORD`; the SDK refreshes once on 401 and raises a typed *TwoFactorRequired* error
+when a second factor is needed.
 
 ## Configuration every SDK should get
 
@@ -46,8 +100,7 @@ The `/api` prefix belongs to the base URL; endpoint paths never repeat it (`GET 
 
 ## Tóm tắt tiếng Việt
 
-Chọn SDK theo ngôn ngữ dự án từ repo hitechcloudvn/hitechcloud-sdk (bảng gói ở references/languages.md);
-xem README của từng SDK để có lệnh cài hiện hành. Cấu hình: base URL (production
+SDK chung v2.1.0 (repo hitechcloudvn/hitechcloud-sdk): PHP `composer require hitechcloud/sdk:^2.1`, Go `.../sdk/go/v2`, Rust crate `hitechcloud-sdk`; npm/PyPI/Maven/NuGet/RubyGems chưa có, cài từ thư mục `sdk/<ngôn ngữ>` theo tag. Chỉ cần một sản phẩm thì dùng skill `hitechcloud-<sản phẩm>-sdk`. Cấu hình: base URL (production
 `https://api.hitechcloud.vn/api`, OTE `https://ote.hitechcloud.vn/api`, ghi đè bằng `HITECHCLOUD_API_URL`), token cá nhân đọc từ
 `HITECHCLOUD_TOKEN`, chỉ tự thử lại GET khi 429/503. Không ghi cứng token; dùng OTE khi kiểm thử; hỏi
 người dùng trước khi chạy lệnh tốn tiền hoặc phá huỷ.

@@ -5,7 +5,8 @@ license: MIT
 compatibility: Needs the hitechcloud CLI installed (see the repository README) and network access to the HiTechCloud User API.
 metadata:
   author: HiTechCloud
-  version: "0.1.0"
+  version: "0.2.0"
+  cli-version: "0.2.1"
   docs: https://developers.hitechcloud.vn/cli
 ---
 
@@ -16,8 +17,13 @@ https://developers.hitechcloud.vn/cli). The command is `hitechcloud`.
 
 ## First steps
 
-1. Check it is installed: `hitechcloud --version`. If not, follow the install section of the repository
-   README; do not install from unofficial sources.
+1. Check it is installed: `hitechcloud version`. If not, install from an official source only:
+   ```bash
+   brew install hitechcloudvn/tap/hitechcloud-cli          # macOS / Linux (Homebrew tap)
+   go install github.com/hitechcloudvn/hitechcloud-cli/cmd/hitechcloud@latest
+   ```
+   or download `hitechcloud_<version>_<os>_<arch>.tar.gz` / `.zip` plus `checksums.txt` from
+   https://github.com/hitechcloudvn/hitechcloud-cli/releases/latest and verify the SHA-256.
 2. Discover commands instead of guessing: `hitechcloud --help` and `hitechcloud <command> --help`.
    Subcommands and flags may change between releases; trust the help output over this file.
 3. Sign in. The default and recommended method is a personal access token created at
@@ -39,6 +45,16 @@ https://developers.hitechcloud.vn/cli). The command is `hitechcloud`.
 `HITECHCLOUD_API_URL` overrides the preset. `legacy` / `my` are aliases of `production`
 (`https://my.hitechcloud.vn/api` redirects there).
 
+## Connecting AI assistants
+
+`hitechcloud mcp config <client>` prints the snippet and `hitechcloud mcp install <client>` writes it
+(asks first, keeps a timestamped backup). Clients: claude-code, claude-desktop, cursor, vscode,
+windsurf, codex, chatgpt, gemini, antigravity, copilot-cli, devin, cline, roo, continue, zed, kiro,
+amazon-q, visual-studio, junie. Default is OAuth; `--token-env HITECHCLOUD_TOKEN` sends a personal
+access token from that variable instead. See the hitechcloud-ai-clients skill for per-client plugins.
+
+`hitechcloud ai ...` calls the OpenAI-compatible AI Hub model API (see the hitechcloud-ai-hub skill).
+
 ## Usage pattern
 
 1. Run read commands freely (services, domains, DNS, invoices, tickets, balance). Prefer JSON output
@@ -50,7 +66,7 @@ https://developers.hitechcloud.vn/cli). The command is `hitechcloud`.
 
 ## Tóm tắt tiếng Việt
 
-CLI `hitechcloud` (repo hitechcloudvn/hitechcloud-cli). Kiểm bằng `hitechcloud --version`, xem lệnh bằng
+CLI `hitechcloud` (repo hitechcloudvn/hitechcloud-cli, v0.2.1). Cài: `brew install hitechcloudvn/tap/hitechcloud-cli`, `go install ...@latest` hoặc tải bản phát hành kèm checksums.txt. `hitechcloud mcp install <client>` nối trợ lý AI (19 client). Kiểm bằng `hitechcloud version`, xem lệnh bằng
 `hitechcloud --help` (tin vào help hơn tệp này). Đăng nhập mặc định bằng token cá nhân tạo ở
 my.hitechcloud.vn → **API & MCP** (`hitechcloud login`); CI dùng biến `HITECHCLOUD_TOKEN`. Base URL đặt
 bằng preset hoặc `HITECHCLOUD_API_URL` (production `https://api.hitechcloud.vn/api`). Lệnh tốn tiền/phá huỷ:
