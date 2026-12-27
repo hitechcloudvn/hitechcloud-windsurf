@@ -1,0 +1,24 @@
+# Changelog
+
+All notable changes to this project are documented here. The format follows
+[Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
+[Semantic Versioning](https://semver.org/).
+
+## [Unreleased]
+
+## [0.1.0] - 2026-12-27
+
+### Added
+
+1. Devin plugin `hitechcloud` (`.devin-plugin/plugin.json`) for Devin Desktop (formerly Windsurf) and Devin CLI:
+   customer MCP server `hitechcloud` (`https://mcp.hitechcloud.vn/mcp`, OAuth 2.1), always-on safety rules in
+   `AGENTS.md`, the read-only agent `hitechcloud-account-reviewer` and the nine HiTechCloud Agent Skills from
+   hitechcloud-skills v0.1.2, vendored unchanged.
+2. Legacy Windsurf files: safety rule and five workflows under `windsurf/.windsurf/`.
+3. Example `mcp_config.json` files (Devin and Windsurf; OAuth, personal token, AI Gateway model MCP) and
+   `scripts/install_mcp.py`.
+4. CI: manifest and configuration checks, Agent Skills validator, gitleaks and public-content scan; release
+   workflow.
+
+[Unreleased]: https://github.com/hitechcloudvn/hitechcloud-windsurf/compare/v0.1.0...HEAD
+[0.1.0]: https://github.com/hitechcloudvn/hitechcloud-windsurf/releases/tag/v0.1.0

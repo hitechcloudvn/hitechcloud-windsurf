@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "hitechcloud-ai": {
+      "url": "https://ai-hub.hitechcloud.vn/gateway/mcp",
+      "transport": "http",
+      "headers": {
+        "Authorization": "Bearer ${env:HITECHCLOUD_AI_API_KEY}"
+      }
+    }
+  }
+}

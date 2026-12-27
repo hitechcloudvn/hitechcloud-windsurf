@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "hitechcloud": {
+      "serverUrl": "https://mcp.hitechcloud.vn/mcp",
+      "headers": {
+        "Authorization": "Bearer ${env:HITECHCLOUD_TOKEN}"
+      }
+    }
+  }
+}

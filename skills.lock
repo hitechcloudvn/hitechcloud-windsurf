@@ -1,0 +1,22 @@
+{
+  "dest": "skills",
+  "tag": "v0.1.2",
+  "upstream": "hitechcloudvn/hitechcloud-skills",
+  "path": "plugins/hitechcloud/skills",
+  "files": {
+    "hitechcloud-ai-hub/SKILL.md": "8df3b8cd26cbe0eae50e68c2573172eb176aafaf1aca9de3f6635ef3aa7e8f38",
+    "hitechcloud-billing/SKILL.md": "f7ef05f485cb8adada1020baca5a18f2aed18f99aae0ae1df7f9e4d75e1944c3",
+    "hitechcloud-cli/SKILL.md": "ead4862a250831e49b7267ca38c995f1feeda8c1f64539da5b7fffe6049fd10d",
+    "hitechcloud-dns/SKILL.md": "16686c5321180f6a38cf3d0a3d4c384a4e45cbd16870c64592c761506b2eed6a",
+    "hitechcloud-dns/references/record-cheatsheet.md": "93d2d019cb0a821735d11a84c09fbeaed95b3e02487cbe2d72dddbf383fae89f",
+    "hitechcloud-domains/SKILL.md": "a2d54b8a1fbbad0ed4fce4583403e7d2b810253e0244ddd791e89c15a30c9fd1",
+    "hitechcloud-mcp/SKILL.md": "e1d3a95caa281bdd1b4aec5a435e1eaf73c1fc704dbbbacdeb5a890f578b8120",
+    "hitechcloud-mcp/references/scopes-and-errors.md": "81dc68b44a831186f0439b99c3aa425ed73ce51f9449ac00237b6123cbccca98",
+    "hitechcloud-sdk/SKILL.md": "4976f86fc4c0612a82d74660c3f2285a51f29c1e1954232fb1c44073db1aaf16",
+    "hitechcloud-sdk/references/languages.md": "6adb578849178619521a29b53dbc74e83ca8697989ea3f75ef0aff7b5bcc8b08",
+    "hitechcloud-support-tickets/SKILL.md": "ea70f62b54794ad344737f6da207f0b776df44503f37640b33311c7487e7936f",
+    "hitechcloud-user-api/SKILL.md": "ba160eb3c02a48b5c84bd8c9812a6bb68bc6da0fbcc23d895c4c2f021a876396",
+    "hitechcloud-user-api/references/endpoints.md": "7dd87ab5052cb956adb8a45c55cd5e4b56d2c5d2cd35dd5ce5184bf0bfd95023",
+    "hitechcloud-user-api/scripts/hitechcloud_api.py": "07495a55cc5deca2df1b887d3c2a9a4485a598a7cec5f667f1c77a3c958e0f31"
+  }
+}
