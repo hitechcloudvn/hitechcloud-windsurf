@@ -6,6 +6,13 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [0.3.1] - 2026-12-27
+
+### Changed
+
+1. Skills re-vendored from hitechcloud-skills v0.3.1: `hitechcloud-panel` now gives the official install
+   command `bash <(curl -fsSL https://get.panel.hitechcloud.vn)` (verifies signature and checksums first).
+
 ## [0.3.0] - 2026-12-27
 
 ### Changed
@@ -38,7 +45,8 @@ All notable changes to this project are documented here. The format follows
 4. CI: manifest and configuration checks, Agent Skills validator, gitleaks and public-content scan; release
    workflow.
 
-[Unreleased]: https://github.com/hitechcloudvn/hitechcloud-windsurf/compare/v0.3.0...HEAD
+[Unreleased]: https://github.com/hitechcloudvn/hitechcloud-windsurf/compare/v0.3.1...HEAD
+[0.3.1]: https://github.com/hitechcloudvn/hitechcloud-windsurf/compare/v0.3.0...v0.3.1
 [0.3.0]: https://github.com/hitechcloudvn/hitechcloud-windsurf/compare/v0.2.0...v0.3.0
 [0.2.0]: https://github.com/hitechcloudvn/hitechcloud-windsurf/compare/v0.1.0...v0.2.0
 [0.1.0]: https://github.com/hitechcloudvn/hitechcloud-windsurf/releases/tag/v0.1.0
