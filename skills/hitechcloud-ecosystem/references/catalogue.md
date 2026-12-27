@@ -156,22 +156,22 @@ Generated from catalogue.json (checked 2026-12-27). `yes` = found on the public 
 | [hitechcloud-whmcs-storage](https://github.com/hitechcloudvn/hitechcloud-whmcs-storage) | reseller-module | v0.1.0 |  |
 | [hitechpos-sdk](https://github.com/hitechcloudvn/hitechpos-sdk) | sdk-product | v1.0.1 | go `github.com/hitechcloudvn/hitechpos-sdk/sdk/go` yes; maven `vn.hitechcloud:hitechpos-sdk` no; npm `@hitechcloudvn/hitechpos-sdk` no; packagist `hitechcloudvn/hitechpos-sdk` no; pypi `hitechpos` no |
 | [terraform-provider-hitechcloud](https://github.com/hitechcloudvn/terraform-provider-hitechcloud) | infrastructure-as-code | v1.3.1 | go `github.com/hitechcloudvn/terraform-provider-hitechcloud` yes; GPG-signed SHA256SUMS |
-| [hitechcloud-panel-releases](https://github.com/hitechcloudvn/hitechcloud-panel-releases) | hosting-control-panel | `<component>-v<version>` | HiTechCloud Panel builds; SHA256SUMS + SHA256SUMS.asc (GPG `9A8B5A338EF9F1E58AD25368B005666BC054D302`) |
+| [hitechcloud-panel-releases](https://github.com/hitechcloudvn/hitechcloud-panel-releases) | hosting-control-panel | `<component>-v<version>` | HiTechCloud Panel builds; SHA256SUMS + SHA256SUMS.asc (GPG `9A8B5A338EF9F1E58AD25368B005666BC054D302`) + SHA256SUMS.sig (Ed25519 `a75d0fef44427f5c` from 4.3.2); RPM/DEB repository https://packages.hitechcloud.org |
 | [vietqr-core-sdk](https://github.com/hitechcloudvn/vietqr-core-sdk) | sdk-product | v1.0.0 | swiftpm `VietQR` git; nuget `VietQR.Core.SDK` no; go `github.com/hitechcloudvn/vietqr-core-sdk/sdks/golang` yes; maven `io.vietqr:vietqr-core-sdk` no; npm `@vietqr/core-sdk` no; packagist `vietqr/core-sdk` no; pypi `vietqr-core` no; rubygems `vietqr` no; crates.io `vietqr` no; crates.io `vietqr-gateway` no |
 | [homebrew-tap](https://github.com/hitechcloudvn/homebrew-tap) | mail-and-distribution |  | homebrew `hitechcloudvn/tap/hitechcloud-cli` yes; homebrew-cask `hitechcloudvn/tap/hitechcloud-mail` yes |
-| [hitechcloud-skills](https://github.com/hitechcloudvn/hitechcloud-skills) | ai-client-plugin | v0.3.1 |  |
-| [hitechcloud-codex](https://github.com/hitechcloudvn/hitechcloud-codex) | ai-client-plugin | v0.3.1 |  |
-| [hitechcloud-chatgpt](https://github.com/hitechcloudvn/hitechcloud-chatgpt) | ai-client-plugin | v0.3.1 |  |
-| [hitechcloud-gemini](https://github.com/hitechcloudvn/hitechcloud-gemini) | ai-client-plugin | v0.3.1 |  |
+| [hitechcloud-skills](https://github.com/hitechcloudvn/hitechcloud-skills) | ai-client-plugin | v0.3.2 |  |
+| [hitechcloud-codex](https://github.com/hitechcloudvn/hitechcloud-codex) | ai-client-plugin | v0.3.2 |  |
+| [hitechcloud-chatgpt](https://github.com/hitechcloudvn/hitechcloud-chatgpt) | ai-client-plugin | v0.3.2 |  |
+| [hitechcloud-gemini](https://github.com/hitechcloudvn/hitechcloud-gemini) | ai-client-plugin | v0.3.2 |  |
 | [hitechcloud-adk](https://github.com/hitechcloudvn/hitechcloud-adk) | ai-client-plugin | v0.1.0 |  |
-| [hitechcloud-copilot](https://github.com/hitechcloudvn/hitechcloud-copilot) | ai-client-plugin | v0.3.1 |  |
+| [hitechcloud-copilot](https://github.com/hitechcloudvn/hitechcloud-copilot) | ai-client-plugin | v0.3.2 |  |
 | [hitechcloud-copilot-studio](https://github.com/hitechcloudvn/hitechcloud-copilot-studio) | ai-client-plugin | v0.1.0 |  |
-| [hitechcloud-kiro](https://github.com/hitechcloudvn/hitechcloud-kiro) | ai-client-plugin | v0.3.1 |  |
-| [hitechcloud-cursor](https://github.com/hitechcloudvn/hitechcloud-cursor) | ai-client-plugin | v0.3.1 |  |
-| [hitechcloud-windsurf](https://github.com/hitechcloudvn/hitechcloud-windsurf) | ai-client-plugin | v0.3.1 |  |
-| [hitechcloud-cline](https://github.com/hitechcloudvn/hitechcloud-cline) | ai-client-plugin | v0.3.1 |  |
-| [hitechcloud-roo](https://github.com/hitechcloudvn/hitechcloud-roo) | ai-client-plugin | v0.3.1 |  |
-| [hitechcloud-continue](https://github.com/hitechcloudvn/hitechcloud-continue) | ai-client-plugin | v0.3.1 |  |
+| [hitechcloud-kiro](https://github.com/hitechcloudvn/hitechcloud-kiro) | ai-client-plugin | v0.3.2 |  |
+| [hitechcloud-cursor](https://github.com/hitechcloudvn/hitechcloud-cursor) | ai-client-plugin | v0.3.2 |  |
+| [hitechcloud-windsurf](https://github.com/hitechcloudvn/hitechcloud-windsurf) | ai-client-plugin | v0.3.2 |  |
+| [hitechcloud-cline](https://github.com/hitechcloudvn/hitechcloud-cline) | ai-client-plugin | v0.3.2 |  |
+| [hitechcloud-roo](https://github.com/hitechcloudvn/hitechcloud-roo) | ai-client-plugin | v0.3.2 |  |
+| [hitechcloud-continue](https://github.com/hitechcloudvn/hitechcloud-continue) | ai-client-plugin | v0.3.2 |  |
 | [hitechcloud-zed](https://github.com/hitechcloudvn/hitechcloud-zed) | ai-client-plugin | v0.1.1 |  |
 | [hitechcloud-neovim](https://github.com/hitechcloudvn/hitechcloud-neovim) | ai-client-plugin | v0.1.0 |  |
 | [hitechcloud-jetbrains](https://github.com/hitechcloudvn/hitechcloud-jetbrains) | ai-client-plugin | v0.1.0 |  |

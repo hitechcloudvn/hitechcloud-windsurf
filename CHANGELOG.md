@@ -6,6 +6,16 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [0.3.2] - 2026-12-28
+
+### Changed
+
+1. Skills re-vendored from hitechcloud-skills v0.3.2: `hitechcloud-panel` now says hitechcloud.org is retired
+   (product site and docs https://panel.hitechcloud.vn; only `mirrors.hitechcloud.org` stays as the download
+   host), gives the new Ed25519 release key `a75d0fef44427f5c` from Panel 4.3.2 (servers on CLI 4.0.1 to
+   4.3.1 re-run `bash <(curl -fsSL https://get.panel.hitechcloud.vn)` once) and the package repository
+   https://packages.hitechcloud.org.
+
 ## [0.3.1] - 2026-12-27
 
 ### Changed

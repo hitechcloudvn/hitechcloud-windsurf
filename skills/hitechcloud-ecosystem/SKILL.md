@@ -5,7 +5,7 @@ license: MIT
 compatibility: Reference only; no network access needed. Machine-readable data is in catalogue.json and llms.txt at the root of hitechcloudvn/hitechcloud-skills.
 metadata:
   author: HiTechCloud
-  version: "0.3.0"
+  version: "0.3.2"
   docs: https://developers.hitechcloud.vn
 ---
 
@@ -57,7 +57,8 @@ the matching `hitechcloud-<product>-sdk` skill lists them.
    `brew install --cask hitechcloudvn/tap/hitechcloud-mail`.
 5. **GitHub Releases**: every repository attaches built packages (tgz, whl, jar, nupkg, gem, crate, zip)
    plus SHA256SUMS. HiTechCloud Panel builds are in hitechcloudvn/hitechcloud-panel-releases with
-   `SHA256SUMS` signed by GPG key `9A8B5A338EF9F1E58AD25368B005666BC054D302`. npm, PyPI, NuGet, RubyGems, Maven Central and the Terraform Registry do not carry
+   `SHA256SUMS` signed by GPG key `9A8B5A338EF9F1E58AD25368B005666BC054D302` (and Ed25519 key
+   `a75d0fef44427f5c` from 4.3.2), plus RPM/DEB packages at https://packages.hitechcloud.org. npm, PyPI, NuGet, RubyGems, Maven Central and the Terraform Registry do not carry
    HiTechCloud packages yet; install from the release or git.
 
 Per-repository table with package names and status: [references/catalogue.md](references/catalogue.md).

@@ -1,6 +1,6 @@
 {
   "dest": "skills",
-  "tag": "v0.3.1",
+  "tag": "v0.3.2",
   "upstream": "hitechcloudvn/hitechcloud-skills",
   "path": "plugins/hitechcloud/skills",
   "files": {
@@ -22,8 +22,8 @@
     "hitechcloud-domain-sdk/SKILL.md": "989dd1beee0a53ef97f27ab483d1b293a701ec69d70f04f70826f169ffff15bc",
     "hitechcloud-domain-sdk/references/endpoints.md": "2fa323e510ef7fb8bf103c22db836d4606b3870427b01ff527032452a5ef22e4",
     "hitechcloud-domains/SKILL.md": "a2d54b8a1fbbad0ed4fce4583403e7d2b810253e0244ddd791e89c15a30c9fd1",
-    "hitechcloud-ecosystem/SKILL.md": "381b60439068274670586e9d63b8df67dab3c4d6ef831220820759187dad7259",
-    "hitechcloud-ecosystem/references/catalogue.md": "e05ab2d835f2353473e3db48e5fbdf5517b2bdcfc772de04fbd17276a601a6c2",
+    "hitechcloud-ecosystem/SKILL.md": "411a8fc740f9ea80e2b2717c90040e5beaf67b880d46d34ec52e5ac2f665f9d2",
+    "hitechcloud-ecosystem/references/catalogue.md": "6574f064e192e2fc0cee7ff77b742ad3bbc9390a0fff7f27a1592cec704278d8",
     "hitechcloud-einvoice-sdk/SKILL.md": "0e83bdfc739c75beda72fce1c8aaf7dc075333e9858afdf53b2c8ee4ba90fd5f",
     "hitechcloud-einvoice-sdk/references/endpoints.md": "db291b59a7576b88a39581e77ac1119876b410612df7b669bc9fbdf3f6ec4b54",
     "hitechcloud-ekyc-sdk/SKILL.md": "71f960bb9c837f5c10a20c6417349740c39cf3a87f18b90e754b1ae85d55c2ce",
@@ -52,7 +52,7 @@
     "hitechcloud-network-sdk/SKILL.md": "2f4955adfdae474c1935740185d07d53a15142194e68ce12cb750601398dd789",
     "hitechcloud-network-sdk/references/endpoints.md": "5a1f3677a8985812f6f3d2e4b1caaa9a9108b8533ff44a6b7600020583b02d20",
     "hitechcloud-omnichannel-sdk/SKILL.md": "0ef7400a4ead00e6be507425c5f2fcfde65c2121d1ea49a944870f84baeae50d",
-    "hitechcloud-panel/SKILL.md": "7c893e94cf3ce14e3decf001e2f6d493e0e55d72ffaf4bdbaf9064750eb162d7",
+    "hitechcloud-panel/SKILL.md": "9fddeeac4ccf779938cf520baf790e98f08626d307878e6bd029fb6fa05ab280",
     "hitechcloud-payconnect-sdk/SKILL.md": "3e98e4a8c74a1a819b300a67e2249c536b8ecdfe25f74a72756dbb5da4c72ecb",
     "hitechcloud-payconnect-sdk/references/endpoints.md": "b439c370341e95839a2f0c65c09fd285e6a81ad2bac079928489aa1312e41281",
     "hitechcloud-pdp-sdk/SKILL.md": "711b3fdc37e8ce0633234bc55eb2edbecaac9ef6a5e5d2d9d2b369867460a5bd",
