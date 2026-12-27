@@ -1,6 +1,6 @@
 {
   "dest": "skills",
-  "tag": "v0.2.0",
+  "tag": "v0.2.1",
   "upstream": "hitechcloudvn/hitechcloud-skills",
   "path": "plugins/hitechcloud/skills",
   "files": {
@@ -23,7 +23,7 @@
     "hitechcloud-domain-sdk/references/endpoints.md": "4b6ad9cf18fc9f3c250773aaca23f8b58654ab8187d9e1d277cea6a280d7b93e",
     "hitechcloud-domains/SKILL.md": "a2d54b8a1fbbad0ed4fce4583403e7d2b810253e0244ddd791e89c15a30c9fd1",
     "hitechcloud-ecosystem/SKILL.md": "343c1e2cb8da472b1e857e0b6a969d46af261039c6cfafa6221186d1eedbe3a4",
-    "hitechcloud-ecosystem/references/catalogue.md": "2c2cca5cc0e46fce6b15ebe466c89da8945b1f06193a0cd487eddfd1a888e95d",
+    "hitechcloud-ecosystem/references/catalogue.md": "6bb02399942c05734aded8aed939f04ae60e548bc83131d6f9ca27323c86908e",
     "hitechcloud-einvoice-sdk/SKILL.md": "9ae4100d63b56abc8a3126736c0ab56246385da6ad8828c5a719668c1ee333c8",
     "hitechcloud-einvoice-sdk/references/endpoints.md": "e77cfc2ffb23b1414411bb095a14233c8c4032480dab6a2faf6a4feb18a94ce2",
     "hitechcloud-ekyc-sdk/SKILL.md": "bdf8539c5768b90cc2fc0bdb032d69b4d8646dc24278ca0e5471a553ae9ec4da",
@@ -84,8 +84,8 @@
     "hitechcloud-storage-sdk/SKILL.md": "b1911b9beddaba296fc1a014f0b3eb6b216725605fe3b584e974694cbfb963f3",
     "hitechcloud-storage-sdk/references/endpoints.md": "3fda251d298fa67fcbbbf149dd5187f88042edba07fc5ddb4e3e99651a66b8a9",
     "hitechcloud-support-tickets/SKILL.md": "ea70f62b54794ad344737f6da207f0b776df44503f37640b33311c7487e7936f",
-    "hitechcloud-terraform/SKILL.md": "7d187375c82548e2f1a900adc3df50d08df0e57a0eef44e2bf690855a7d2b82e",
-    "hitechcloud-terraform/references/resources.md": "cecf5e00cc75bbbe57567e72954249197f3e189ee98554e97202dc32833ccee9",
+    "hitechcloud-terraform/SKILL.md": "f8db99472d5f6b8a5dbbcce1d76fb7327a8eab755d2dcb80fb92c04063c66843",
+    "hitechcloud-terraform/references/resources.md": "4463b1f63a92a64712e0d88ee485bdb0e46470919e762fdec6d122be87df3435",
     "hitechcloud-tools-sdk/SKILL.md": "33e7acd976043f9d6d70b6a83eca8ef8e438c547819c68269b72d9c9718eec62",
     "hitechcloud-user-api/SKILL.md": "ba160eb3c02a48b5c84bd8c9812a6bb68bc6da0fbcc23d895c4c2f021a876396",
     "hitechcloud-user-api/references/endpoints.md": "7dd87ab5052cb956adb8a45c55cd5e4b56d2c5d2cd35dd5ce5184bf0bfd95023",

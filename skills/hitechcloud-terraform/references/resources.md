@@ -1,11 +1,23 @@
 # terraform-provider-hitechcloud resources and data sources
 
-From the README of https://github.com/hitechcloudvn/terraform-provider-hitechcloud at v1.2.2. Per-resource arguments and import IDs: `docs/` in the repository.
+From the README of https://github.com/hitechcloudvn/terraform-provider-hitechcloud at v1.3.0. Per-resource arguments and import IDs: `docs/` in the repository.
 
 ## Resources
 
 | Resource | Description |
 | --- | --- |
+| `hitechcloud_service` | Order any product (generic), label, billing cycle, cancel on destroy |
+| `hitechcloud_cloud_server` | Order a Cloud Server / VPS / VDS, power state, OS reinstall |
+| `hitechcloud_dedicated_server` | Order a dedicated server, power state, reinstall |
+| `hitechcloud_gpu_server` | Order a GPU server, power state |
+| `hitechcloud_storage_service` | Order S3 object storage (exposes endpoint/region) |
+| `hitechcloud_hosting` | Order web / email hosting for a domain |
+| `hitechcloud_license` | Order a software licence (exposes licence key/details) |
+| `hitechcloud_domain` | Register or transfer a domain, nameservers, registrar lock, auto-renew |
+| `hitechcloud_ssl_certificate` | Order an SSL certificate |
+| `hitechcloud_s3_access_key` | S3 access/secret key of a storage service, rotation |
+| `hitechcloud_pve_snapshot` | Snapshot of a Proxmox cloud server |
+| `hitechcloud_cloudns_record` | Record in a managed DNS (ClouDNS) zone |
 | `hitechcloud_dns_zone` | DNS zone of a hosted service |
 | `hitechcloud_dns_record` | Record inside a DNS zone |
 | `hitechcloud_domain_dns_record` | DNS record of a registered domain |
@@ -46,6 +58,15 @@ From the README of https://github.com/hitechcloudvn/terraform-provider-hitechclo
 
 | Data Source | Description |
 | --- | --- |
+| `hitechcloud_product_groups` | Service groups and product pages (from the group SDKs) |
+| `hitechcloud_group_services` | Your services in one group (compute, gpu, storage, ...) |
+| `hitechcloud_subcategories`, `hitechcloud_product` | Catalogue lookup (cycles, prices, config) |
+| `hitechcloud_order_quote` | Price quote before ordering |
+| `hitechcloud_invoice` | One invoice |
+| `hitechcloud_service_methods`, `hitechcloud_server_power` | Module routes and power state of a service |
+| `hitechcloud_license`, `hitechcloud_certificate`, `hitechcloud_ssl_products` | Licence, certificate (PEM) and SSL products |
+| `hitechcloud_s3_credentials` | S3 credentials of a storage service |
+| `hitechcloud_cloudns_zones`, `hitechcloud_cloudns_records` | Managed DNS zones and records |
 | `hitechcloud_account` | Account / billing profile |
 | `hitechcloud_contacts` | Account contacts |
 | `hitechcloud_services` | All services of the account |

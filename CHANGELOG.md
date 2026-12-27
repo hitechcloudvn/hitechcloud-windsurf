@@ -10,9 +10,9 @@ All notable changes to this project are documented here. The format follows
 
 ### Changed
 
-1. Skills re-vendored from hitechcloud-skills v0.2.0: 51 skills (was 9), adding the ecosystem map,
+1. Skills re-vendored from hitechcloud-skills v0.2.1: 51 skills (was 9), adding the ecosystem map,
    core and product SDKs, Laravel/Rust/Go/webhooks, reseller modules, Terraform, CLI, HiTechCloud Mail,
-   AI client plugins and staff MCP rules.
+   AI client plugins and staff MCP rules; Terraform provider v1.3.0.
 
 ## [0.1.0] - 2026-12-27
 
