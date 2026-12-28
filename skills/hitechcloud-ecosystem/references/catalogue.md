@@ -1,6 +1,6 @@
 # HiTechCloud ecosystem catalogue
 
-Generated from catalogue.json (checked 2026-12-27). `yes` = found on the public registry that day, `no` = not yet (install from the GitHub release), `git` = installed from git.
+Generated from catalogue.json (checked 2026-12-29). `yes` = found on the public registry that day, `no` = not yet (install from the GitHub release), `git` = installed from git.
 
 | Repository | Category | Release | Packages |
 |---|---|---|---|
@@ -159,21 +159,23 @@ Generated from catalogue.json (checked 2026-12-27). `yes` = found on the public 
 | [hitechcloud-panel-releases](https://github.com/hitechcloudvn/hitechcloud-panel-releases) | hosting-control-panel | `<component>-v<version>` | HiTechCloud Panel builds; SHA256SUMS + SHA256SUMS.asc (GPG `9A8B5A338EF9F1E58AD25368B005666BC054D302`) + SHA256SUMS.sig (Ed25519 `a75d0fef44427f5c` from 4.3.2); RPM/DEB repository https://packages.panel.hitechcloud.vn |
 | [vietqr-core-sdk](https://github.com/hitechcloudvn/vietqr-core-sdk) | sdk-product | v1.0.0 | swiftpm `VietQR` git; nuget `VietQR.Core.SDK` no; go `github.com/hitechcloudvn/vietqr-core-sdk/sdks/golang` yes; maven `io.vietqr:vietqr-core-sdk` no; npm `@vietqr/core-sdk` no; packagist `vietqr/core-sdk` no; pypi `vietqr-core` no; rubygems `vietqr` no; crates.io `vietqr` no; crates.io `vietqr-gateway` no |
 | [homebrew-tap](https://github.com/hitechcloudvn/homebrew-tap) | mail-and-distribution |  | homebrew `hitechcloudvn/tap/hitechcloud-cli` yes; homebrew-cask `hitechcloudvn/tap/hitechcloud-mail` yes |
-| [hitechcloud-skills](https://github.com/hitechcloudvn/hitechcloud-skills) | ai-client-plugin | v0.3.4 |  |
-| [hitechcloud-codex](https://github.com/hitechcloudvn/hitechcloud-codex) | ai-client-plugin | v0.3.4 |  |
-| [hitechcloud-chatgpt](https://github.com/hitechcloudvn/hitechcloud-chatgpt) | ai-client-plugin | v0.3.4 |  |
-| [hitechcloud-gemini](https://github.com/hitechcloudvn/hitechcloud-gemini) | ai-client-plugin | v0.3.4 |  |
+| [hitechcloud-skills](https://github.com/hitechcloudvn/hitechcloud-skills) | ai-client-plugin | v0.4.0 |  |
+| [hitechcloud-codex](https://github.com/hitechcloudvn/hitechcloud-codex) | ai-client-plugin | v0.4.0 |  |
+| [hitechcloud-chatgpt](https://github.com/hitechcloudvn/hitechcloud-chatgpt) | ai-client-plugin | v0.4.0 |  |
+| [hitechcloud-gemini](https://github.com/hitechcloudvn/hitechcloud-gemini) | ai-client-plugin | v0.4.0 |  |
 | [hitechcloud-adk](https://github.com/hitechcloudvn/hitechcloud-adk) | ai-client-plugin | v0.1.0 |  |
-| [hitechcloud-copilot](https://github.com/hitechcloudvn/hitechcloud-copilot) | ai-client-plugin | v0.3.4 |  |
+| [hitechcloud-copilot](https://github.com/hitechcloudvn/hitechcloud-copilot) | ai-client-plugin | v0.4.0 |  |
 | [hitechcloud-copilot-studio](https://github.com/hitechcloudvn/hitechcloud-copilot-studio) | ai-client-plugin | v0.1.0 |  |
-| [hitechcloud-kiro](https://github.com/hitechcloudvn/hitechcloud-kiro) | ai-client-plugin | v0.3.4 |  |
-| [hitechcloud-cursor](https://github.com/hitechcloudvn/hitechcloud-cursor) | ai-client-plugin | v0.3.4 |  |
-| [hitechcloud-windsurf](https://github.com/hitechcloudvn/hitechcloud-windsurf) | ai-client-plugin | v0.3.4 |  |
-| [hitechcloud-cline](https://github.com/hitechcloudvn/hitechcloud-cline) | ai-client-plugin | v0.3.4 |  |
-| [hitechcloud-roo](https://github.com/hitechcloudvn/hitechcloud-roo) | ai-client-plugin | v0.3.4 |  |
-| [hitechcloud-continue](https://github.com/hitechcloudvn/hitechcloud-continue) | ai-client-plugin | v0.3.4 |  |
+| [hitechcloud-kiro](https://github.com/hitechcloudvn/hitechcloud-kiro) | ai-client-plugin | v0.4.0 |  |
+| [hitechcloud-cursor](https://github.com/hitechcloudvn/hitechcloud-cursor) | ai-client-plugin | v0.4.0 |  |
+| [hitechcloud-windsurf](https://github.com/hitechcloudvn/hitechcloud-windsurf) | ai-client-plugin | v0.4.0 |  |
+| [hitechcloud-cline](https://github.com/hitechcloudvn/hitechcloud-cline) | ai-client-plugin | v0.4.0 |  |
+| [hitechcloud-roo](https://github.com/hitechcloudvn/hitechcloud-roo) | ai-client-plugin | v0.4.0 |  |
+| [hitechcloud-continue](https://github.com/hitechcloudvn/hitechcloud-continue) | ai-client-plugin | v0.4.0 |  |
 | [hitechcloud-zed](https://github.com/hitechcloudvn/hitechcloud-zed) | ai-client-plugin | v0.1.1 |  |
 | [hitechcloud-neovim](https://github.com/hitechcloudvn/hitechcloud-neovim) | ai-client-plugin | v0.1.0 |  |
 | [hitechcloud-jetbrains](https://github.com/hitechcloudvn/hitechcloud-jetbrains) | ai-client-plugin | v0.1.0 |  |
 | [hitechcloud-vscode](https://github.com/hitechcloudvn/hitechcloud-vscode) | ai-client-plugin | v0.1.0 |  |
 | [hitechcloud-visualstudio](https://github.com/hitechcloudvn/hitechcloud-visualstudio) | ai-client-plugin | v0.1.0 |  |
+| [vdb-mariadb-agent-kit](https://github.com/hitechcloudvn/vdb-mariadb-agent-kit) | database |  | Connect AI coding agents to vDB MariaDB with the official MariaDB AI Plugins: least-privilege MCP accounts, SQL templates and agent skills |
+| [vdb-mariadb-vector-rag-vi](https://github.com/hitechcloudvn/vdb-mariadb-vector-rag-vi) | database |  | Vietnamese RAG starter kit on MariaDB Vector (MariaDB 11.8) with the HiTechCloud AI Gateway |

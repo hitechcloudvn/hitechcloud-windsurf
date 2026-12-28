@@ -7,7 +7,7 @@
 
 Official [HiTechCloud](https://hitechcloud.vn) plugin for **Devin Desktop** (the new name of Windsurf since
 June 2026) and **Devin CLI**, plus ready-to-copy configuration for older **Windsurf** builds. It lets the
-agent work on **your own** HiTechCloud account (services and VPS, domains, DNS, invoices, support tickets)
+agent work on **your own** HiTechCloud account (services and VPS, domains, DNS, invoices, support tickets, legal documents and the customer APIs of subscribed services (eContract, eInvoice, Helpdesk, Pay Connect, eKYC, PKI, Status Page, Email Hybrid))
 through the customer MCP server, with always-on safety rules and the official HiTechCloud Agent Skills.
 
 ## What is in the repository

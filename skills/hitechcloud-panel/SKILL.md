@@ -5,7 +5,7 @@ license: MIT
 compatibility: Reference only. Installing the panel needs a Linux server with root SSH access; verifying downloads needs gpg (or openssl for the Ed25519 signature) and sha256sum.
 metadata:
   author: HiTechCloud
-  version: "0.3.4"
+  version: "0.4.0"
   docs: https://panel.hitechcloud.vn
 ---
 
@@ -20,7 +20,7 @@ JSC): websites, domains, mail, databases and server administration from one inte
 | Live demo | https://panel.hitechcloud.vn/demo/ |
 | Built packages (no source code) | https://github.com/hitechcloudvn/hitechcloud-panel-releases |
 | Package repository (RPM/DEB) | https://packages.panel.hitechcloud.vn |
-| Downloads (used by servers) | GitHub Releases of https://github.com/hitechcloudvn/hitechcloud-panel-releases (`releases/download/panel-v<version>/<file>`); newest version: https://get.panel.hitechcloud.vn/version |
+| Downloads (used by servers) | GitHub Releases of https://github.com/hitechcloudvn/hitechcloud-panel-releases (`releases/download/panel-v<version>/<file>`); newest version: https://get.panel.hitechcloud.vn/version (4.3.4 when this skill was published on 2026-12-29; always read the URL before quoting it) |
 | IP lookup service | https://ip.panel.hitechcloud.vn |
 | Order and manage licences | https://my.hitechcloud.vn/cart/hitechcloud-panel/ |
 | Support | https://support.hitechcloud.vn |
@@ -152,7 +152,7 @@ cùng script `install.sh` trong repo, tự kiểm chữ ký GPG và Ed25519 cùn
 tên miền sản phẩm trước đây đã bỏ; mọi tên miền Panel nay dưới panel.hitechcloud.vn (site/tài liệu, `get.`,
 `packages.`, `ip.`), Panel 4.3.3 là bản chuyển máy chủ sang tên miền mới. Từ Panel 4.3.4 không còn mirror tải về nào
 (bỏ cả thiết lập mirror riêng): cài và cập nhật chỉ từ GitHub Releases của hitechcloud-panel-releases
-(bản mới nhất ở https://get.panel.hitechcloud.vn/version), ClamAV lấy chữ ký từ nguồn chính thức mặc định. Từ Panel 4.3.2 khoá ký Ed25519 mới là `a75d0fef44427f5c` (khoá cũ `e36116ab8dcff9ab` đã mất):
+(bản mới nhất ở https://get.panel.hitechcloud.vn/version, là 4.3.4 lúc phát hành skill ngày 29/12/2026), ClamAV lấy chữ ký từ nguồn chính thức mặc định. Từ Panel 4.3.2 khoá ký Ed25519 mới là `a75d0fef44427f5c` (khoá cũ `e36116ab8dcff9ab` đã mất):
 máy đang chạy CLI 4.0.1 đến 4.3.1 phải chạy lại lệnh cài một lần để nhận bản mới nhất. Kho gói RPM/DEB:
 https://packages.panel.hitechcloud.vn (el8/9/10, bookworm/jammy/noble, `index.json`, tệp `.repo`/`.list` mẫu,
 `RPM-GPG-KEY-hitechcloud`). Tài liệu https://panel.hitechcloud.vn/docs/; bản build công khai ở
