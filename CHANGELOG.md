@@ -6,6 +6,16 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [0.3.4] - 2026-12-28
+
+### Changed
+
+1. Skills re-vendored from hitechcloud-skills v0.3.4: `hitechcloud-panel` drops the "Download mirror" row;
+   HiTechCloud Panel 4.3.4 installs and updates only from GitHub Releases of
+   https://github.com/hitechcloudvn/hitechcloud-panel-releases (`panel-v*`, `cli-v*`; newest version at
+   https://get.panel.hitechcloud.vn/version) with `bash <(curl -fsSL https://get.panel.hitechcloud.vn)`;
+   the private-mirror setting is removed and ClamAV uses the official signature source.
+
 ## [0.3.3] - 2026-12-28
 
 ### Changed
@@ -55,7 +65,8 @@ All notable changes to this project are documented here. The format follows
 4. CI: manifest and configuration checks, Agent Skills validator, gitleaks and public-content scan; release
    workflow.
 
-[Unreleased]: https://github.com/hitechcloudvn/hitechcloud-windsurf/compare/v0.3.1...HEAD
+[Unreleased]: https://github.com/hitechcloudvn/hitechcloud-windsurf/compare/v0.3.4...HEAD
+[0.3.4]: https://github.com/hitechcloudvn/hitechcloud-windsurf/compare/v0.3.3...v0.3.4
 [0.3.1]: https://github.com/hitechcloudvn/hitechcloud-windsurf/compare/v0.3.0...v0.3.1
 [0.3.0]: https://github.com/hitechcloudvn/hitechcloud-windsurf/compare/v0.2.0...v0.3.0
 [0.2.0]: https://github.com/hitechcloudvn/hitechcloud-windsurf/compare/v0.1.0...v0.2.0

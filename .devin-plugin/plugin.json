@@ -1,6 +1,6 @@
 {
   "name": "hitechcloud",
-  "version": "0.3.3",
+  "version": "0.3.4",
   "description": "HiTechCloud for Devin Desktop (formerly Windsurf) and Devin CLI: customer MCP server (OAuth 2.1), always-on safety rules, a read-only account reviewer and Agent Skills for services, VPS, domains, DNS, invoices, support tickets, the User API, AI Hub, CLI and SDKs.",
   "author": {
     "name": "HiTechCloud Developers",
