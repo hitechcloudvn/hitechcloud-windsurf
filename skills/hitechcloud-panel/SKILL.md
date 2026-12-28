@@ -5,7 +5,7 @@ license: MIT
 compatibility: Reference only. Installing the panel needs a Linux server with root SSH access; verifying downloads needs gpg (or openssl for the Ed25519 signature) and sha256sum.
 metadata:
   author: HiTechCloud
-  version: "0.3.3"
+  version: "0.3.4"
   docs: https://panel.hitechcloud.vn
 ---
 
@@ -20,15 +20,16 @@ JSC): websites, domains, mail, databases and server administration from one inte
 | Live demo | https://panel.hitechcloud.vn/demo/ |
 | Built packages (no source code) | https://github.com/hitechcloudvn/hitechcloud-panel-releases |
 | Package repository (RPM/DEB) | https://packages.panel.hitechcloud.vn |
-| Download mirror (used by servers) | https://mirrors.panel.hitechcloud.vn |
+| Downloads (used by servers) | GitHub Releases of https://github.com/hitechcloudvn/hitechcloud-panel-releases (`releases/download/panel-v<version>/<file>`); newest version: https://get.panel.hitechcloud.vn/version |
 | IP lookup service | https://ip.panel.hitechcloud.vn |
 | Order and manage licences | https://my.hitechcloud.vn/cart/hitechcloud-panel/ |
 | Support | https://support.hitechcloud.vn |
 
 Every HiTechCloud Panel host name is under `panel.hitechcloud.vn`: website and docs
-(https://panel.hitechcloud.vn, docs under `/docs`), installer (`get.`), packages (`packages.`), mirror
-(`mirrors.`) and IP lookup (`ip.`). The previous product domain is retired; do not give Panel links on any other
-domain, and do not send people to the mirror to read documentation.
+(https://panel.hitechcloud.vn, docs under `/docs`), installer and newest version (`get.`), packages
+(`packages.`) and IP lookup (`ip.`). Release files come only from GitHub Releases of
+hitechcloud-panel-releases (`panel-v<version>`, `cli-v<version>`). The previous product domain is retired; do not
+give Panel links on any other domain.
 
 Not to be confused with the `hitechcloud` CLI for the customer account (skill hitechcloud-cli): the
 panel's own server-side command is `hitechcloudcli`.
@@ -68,12 +69,16 @@ checks the GPG signature of `SHA256SUMS` (fingerprint `9A8B5A338EF9F1E58AD25368B
 below; without gpg, the Ed25519 `SHA256SUMS.sig` by release key `a75d0fef44427f5c`, checked with openssl)
 and the checksum, refuses to run anything that does not verify, then runs `hitechcloudcli server-install`
 with the same arguments (`--help` lists them, `--dry-run` shows what would be done). Full guide:
-https://panel.hitechcloud.vn/docs/. Use only these URLs; do not invent mirrors. Installing changes the
+https://panel.hitechcloud.vn/docs/. Use only these URLs; do not invent other download addresses. Installing changes the
 server: confirm with the user which server it is before running it.
 
 Older `curl -sSL ... | bash` install commands from the retired product domain no longer work: always give
 the `get.panel.hitechcloud.vn` command above. Panel 4.3.3 is the release that moves servers to the new host
 names.
+
+From Panel 4.3.4 there is no download mirror of any kind: the panel's own one is gone and the setting
+for a private one was removed (it is ignored if still set). Every install and update downloads from
+GitHub Releases of hitechcloud-panel-releases and checks the signatures above; ClamAV takes its signatures from the official ClamAV source by default.
 
 ### New release signing key (from Panel 4.3.2)
 
@@ -145,7 +150,9 @@ Enterprise `?cmd=cart&action=add&id=4740`, NOC `id=4742`. Kích hoạt trên má
 Cài đặt (root, máy chủ Linux mới): `bash <(curl -fsSL https://get.panel.hitechcloud.vn)` (tham số như cũ, ví dụ `--dry-run`;
 cùng script `install.sh` trong repo, tự kiểm chữ ký GPG và Ed25519 cùng checksum trước khi chạy); lệnh cài cũ trên
 tên miền sản phẩm trước đây đã bỏ; mọi tên miền Panel nay dưới panel.hitechcloud.vn (site/tài liệu, `get.`,
-`packages.`, `mirrors.`, `ip.`), Panel 4.3.3 là bản chuyển máy chủ sang tên miền mới. Từ Panel 4.3.2 khoá ký Ed25519 mới là `a75d0fef44427f5c` (khoá cũ `e36116ab8dcff9ab` đã mất):
+`packages.`, `ip.`), Panel 4.3.3 là bản chuyển máy chủ sang tên miền mới. Từ Panel 4.3.4 không còn mirror tải về nào
+(bỏ cả thiết lập mirror riêng): cài và cập nhật chỉ từ GitHub Releases của hitechcloud-panel-releases
+(bản mới nhất ở https://get.panel.hitechcloud.vn/version), ClamAV lấy chữ ký từ nguồn chính thức mặc định. Từ Panel 4.3.2 khoá ký Ed25519 mới là `a75d0fef44427f5c` (khoá cũ `e36116ab8dcff9ab` đã mất):
 máy đang chạy CLI 4.0.1 đến 4.3.1 phải chạy lại lệnh cài một lần để nhận bản mới nhất. Kho gói RPM/DEB:
 https://packages.panel.hitechcloud.vn (el8/9/10, bookworm/jammy/noble, `index.json`, tệp `.repo`/`.list` mẫu,
 `RPM-GPG-KEY-hitechcloud`). Tài liệu https://panel.hitechcloud.vn/docs/; bản build công khai ở
