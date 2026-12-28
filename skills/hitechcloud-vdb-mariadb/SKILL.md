@@ -5,7 +5,7 @@ license: MIT
 compatibility: Reference only. Ordering needs a HiTechCloud account (User API token or the customer portal); agent tooling needs the official MariaDB AI Plugins and network access to the database.
 metadata:
   author: HiTechCloud
-  version: "0.1.0"
+  version: "0.1.1"
   docs: https://hitechcloud.vn/vdb-mariadb/
 ---
 
@@ -64,11 +64,15 @@ connection. Use placeholders such as `<your-vdb-host>` in examples; never invent
    Codex: `codex plugin marketplace add mariadb/ai-plugins` then `codex plugin add dev@mariadb`;
    configure connections once with `mariadb-shell -- mcp setup`. The older `MariaDB/mcp` server is
    deprecated; do not start new work on it.
-2. **HiTechCloud repositories for vDB** (independent projects, Apache-2.0):
-   https://github.com/hitechcloudvn/vdb-mariadb-agent-kit (least-privilege MCP accounts with
-   `REQUIRE SSL`, SQL templates and agent skills for vDB) and
-   https://github.com/hitechcloudvn/vdb-mariadb-vector-rag-vi (Vietnamese RAG on MariaDB Vector with the
-   HiTechCloud AI Gateway).
+2. **HiTechCloud repositories for vDB** (independent projects; full list:
+   https://github.com/hitechcloudvn?q=vdb-mariadb):
+
+   | Repository | Purpose |
+   |---|---|
+   | https://github.com/hitechcloudvn/vdb-mariadb-agent-kit | Least-privilege MCP accounts with `REQUIRE SSL`, SQL templates and agent skills for vDB |
+   | https://github.com/hitechcloudvn/vdb-mariadb-vector-rag-vi | Vietnamese RAG on MariaDB Vector with the HiTechCloud AI Gateway |
+   | https://github.com/hitechcloudvn/vdb-mariadb-migrate | Migration to MariaDB: MySQL compatibility checker, PostgreSQL DDL translator, runbook CLI |
+   | https://github.com/hitechcloudvn/vdb-mariadb-slow-query-advisor | Read-only slow query and index advisor (performance_schema, slow log, `EXPLAIN FORMAT=JSON`) |
 3. Give every agent connection its own least-privilege database account (read-only by default); never
    connect an agent with the admin user.
 4. The customer MCP server (hitechcloud-mcp skill) manages the vDB *service* (orders, status, invoices); it
@@ -84,7 +88,7 @@ MariaDB Vector dùng được trên bản 11.8. Bốn gói Starter/Standard/Perf
 3581–3584); đọc biểu mẫu đặt hàng (`GET /order/{product_id}`) trước khi đặt, đặt hàng là tính tiền thật nên
 phải hỏi người dùng. Kết nối luôn dùng TLS, thông tin lấy ở my.hitechcloud.vn. Cho agent AI: dùng bộ plugin AI
 chính thức của MariaDB (https://ai-plugins.mariadb.org/) cùng các repo
-[vdb-mariadb-agent-kit](https://github.com/hitechcloudvn/vdb-mariadb-agent-kit) và
-[vdb-mariadb-vector-rag-vi](https://github.com/hitechcloudvn/vdb-mariadb-vector-rag-vi); mỗi agent một tài
+các repo vdb-mariadb-* của HiTechCloud (agent-kit, vector-rag-vi, migrate, slow-query-advisor; danh sách đầy
+đủ: https://github.com/hitechcloudvn?q=vdb-mariadb); mỗi agent một tài
 khoản quyền tối thiểu. Việc HiTechCloud tham gia MariaDB Ecosystem Hub đang trong quá trình; không ghi là đối
 tác hay được chứng nhận.

@@ -6,6 +6,13 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [0.4.1] - 2026-12-29
+
+### Changed
+
+1. Skills re-vendored from hitechcloud-skills v0.4.1: `hitechcloud-vdb-mariadb` links every
+   vdb-mariadb repository that exists today (agent-kit, vector-rag-vi, migrate, slow-query-advisor).
+
 ## [0.4.0] - 2026-12-29
 
 ### Changed
