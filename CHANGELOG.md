@@ -6,6 +6,25 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [0.4.0] - 2026-12-29
+
+### Changed
+
+1. Skills re-vendored from hitechcloud-skills v0.4.0: `hitechcloud-mcp` matches the live customer MCP
+   server (461 tools in 13 groups on 2026-12-29: account, User API, registrar, managed DNS, legal,
+   eContract, eInvoice, Helpdesk, Pay Connect, eKYC, Private PKI, Status Page, Email Hybrid), states that
+   the server speaks Streamable HTTP only (no SSE endpoint; `mcp-remote` bridge for SSE/stdio-only
+   clients) and adds token and bridge configuration examples.
+2. New skill `hitechcloud-vdb-mariadb`: vDB MariaDB with MariaDB 11.8 LTS, 11.4 LTS and 10.11 LTS,
+   MariaDB Vector on 11.8, the official MariaDB AI Plugins (https://ai-plugins.mariadb.org/) and the
+   vdb-mariadb-* repositories.
+3. `hitechcloud-panel` notes HiTechCloud Panel 4.3.4 as the current release (newest always at
+   https://get.panel.hitechcloud.vn/version; installs only from GitHub Releases of hitechcloud-panel-releases).
+
+### Removed
+
+1. Skill `hitechcloud-mcp-admin` (staff guidance is not part of the public skills).
+
 ## [0.3.4] - 2026-12-28
 
 ### Changed

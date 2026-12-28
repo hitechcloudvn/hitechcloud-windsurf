@@ -1,11 +1,11 @@
 ---
 name: hitechcloud-ecosystem
-description: Map of everything HiTechCloud publishes for developers and AI agents - APIs and base URLs, MCP servers, the core SDK and 24 product SDKs, Laravel/Rust/Go integrations, webhooks, reseller modules, Terraform, CLI, AI client plugins, HiTechCloud Mail, HiTechCloud Panel - with which skill, repository and package to use. Use first when the user asks what HiTechCloud offers for developers, which SDK or repository fits a task, where a package is published, or when no other HiTechCloud skill clearly matches.
+description: Map of everything HiTechCloud publishes for developers and AI agents - APIs and base URLs, the customer MCP server, the core SDK and 24 product SDKs, Laravel/Rust/Go integrations, webhooks, reseller modules, Terraform, CLI, AI client plugins, HiTechCloud Mail, HiTechCloud Panel, vDB MariaDB - with which skill, repository and package to use. Use first when the user asks what HiTechCloud offers for developers, which SDK or repository fits a task, where a package is published, or when no other HiTechCloud skill clearly matches.
 license: MIT
 compatibility: Reference only; no network access needed. Machine-readable data is in catalogue.json and llms.txt at the root of hitechcloudvn/hitechcloud-skills.
 metadata:
   author: HiTechCloud
-  version: "0.3.4"
+  version: "0.4.0"
   docs: https://developers.hitechcloud.vn
 ---
 
@@ -23,13 +23,14 @@ metadata:
 
 Product APIs outside the User API (Registrar, Sender, Pay Connect, eKYC, eInvoice, PDP, PKI, RDAP,
 Status Page, Licensing, ID, AI Shield, Managed DNS, Legal Docs) have their own hosts and key types;
-the matching `hitechcloud-<product>-sdk` skill lists them.
+the matching `hitechcloud-<product>-sdk` skill lists them. The customer MCP server also exposes the
+customer side of eContract, eInvoice, Helpdesk, Pay Connect, eKYC, PKI, Status Page and Email Hybrid.
 
 ## Which skill to use
 
 | Task | Skill |
 |---|---|
-| Act on my account from an AI assistant | hitechcloud-mcp (customers), hitechcloud-mcp-admin (staff only) |
+| Act on my account from an AI assistant | hitechcloud-mcp |
 | Install the plugin in a given AI client | hitechcloud-ai-clients |
 | Raw REST calls, scripts | hitechcloud-user-api |
 | DNS, domains, invoices, tickets workflows | hitechcloud-dns, hitechcloud-domains, hitechcloud-billing, hitechcloud-support-tickets |
@@ -45,6 +46,7 @@ the matching `hitechcloud-<product>-sdk` skill lists them.
 | Terminal and CI | hitechcloud-cli |
 | Email client and its local MCP | hitechcloud-mail |
 | Hosting control panel for your own Linux server: plans, licence, signed downloads | hitechcloud-panel |
+| Managed MariaDB (vDB MariaDB), MariaDB Vector, MariaDB AI Plugins for agents | hitechcloud-vdb-mariadb |
 
 ## Where packages live (checked 2026-12-27)
 
@@ -76,6 +78,6 @@ https://github.com/hitechcloudvn/hitechcloud-skills.
 
 Bản đồ hệ sinh thái nhà phát triển HiTechCloud: base URL (User API `https://api.hitechcloud.vn/api`,
 OTE `https://ote.hitechcloud.vn/api`, MCP khách `https://mcp.hitechcloud.vn/mcp`, AI Gateway tương thích
-OpenAI), bảng chọn skill theo việc (thêm hitechcloud-panel cho HiTechCloud Panel), và nơi phát hành gói (Packagist, Go proxy, crates.io, Homebrew,
+OpenAI), bảng chọn skill theo việc (hitechcloud-panel cho HiTechCloud Panel, hitechcloud-vdb-mariadb cho vDB MariaDB 11.8/11.4/10.11 LTS và MariaDB Vector), và nơi phát hành gói (Packagist, Go proxy, crates.io, Homebrew,
 GitHub Releases; npm/PyPI/NuGet/RubyGems/Maven/Terraform Registry chưa có). Dữ liệu máy đọc:
 `catalogue.json` và `llms.txt` trong repo hitechcloud-skills.

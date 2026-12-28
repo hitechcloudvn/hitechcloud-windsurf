@@ -5,7 +5,7 @@ license: MIT
 compatibility: Needs the chosen AI client and network access to mcp.hitechcloud.vn. OAuth 2.1 where the client supports it, otherwise a personal access token in an environment variable.
 metadata:
   author: HiTechCloud
-  version: "0.2.0"
+  version: "0.3.0"
   docs: https://developers.hitechcloud.vn/ket-noi-mcp
 ---
 
@@ -58,6 +58,7 @@ latest release of each repository.
 | `invalid_scope` | Requested scope is not a HiTechCloud scope; remove it or pick from the hitechcloud-mcp scope list |
 | Tools missing | The token lacks scopes; reconnect with more scopes or create a new token |
 | 401 after it worked | Token expired or revoked (revocation applies within about 30 s) |
+| Client only offers SSE or stdio | The server speaks Streamable HTTP only (no `/sse`); use the `mcp-remote` bridge: `npx -y mcp-remote@0.20.0 https://mcp.hitechcloud.vn/mcp --transport http-only` |
 
 ## Tóm tắt tiếng Việt
 
