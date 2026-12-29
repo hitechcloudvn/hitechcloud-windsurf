@@ -6,6 +6,13 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [0.4.2] - 2026-12-29
+
+### Changed
+
+1. Skills re-vendored from hitechcloud-skills v0.4.2: `hitechcloud-vdb-mariadb` links all 33 vDB MariaDB
+   repositories through the vdb-mariadb-ecosystem index and a new `references/repositories.md`.
+
 ## [0.4.1] - 2026-12-29
 
 ### Changed

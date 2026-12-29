@@ -5,7 +5,7 @@ license: MIT
 compatibility: Reference only; no network access needed. Machine-readable data is in catalogue.json and llms.txt at the root of hitechcloudvn/hitechcloud-skills.
 metadata:
   author: HiTechCloud
-  version: "0.4.1"
+  version: "0.4.2"
   docs: https://developers.hitechcloud.vn
 ---
 
