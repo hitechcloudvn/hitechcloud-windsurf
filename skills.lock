@@ -1,6 +1,6 @@
 {
   "dest": "skills",
-  "tag": "v0.4.1",
+  "tag": "v0.4.2",
   "upstream": "hitechcloudvn/hitechcloud-skills",
   "path": "plugins/hitechcloud/skills",
   "files": {
@@ -22,8 +22,8 @@
     "hitechcloud-domain-sdk/SKILL.md": "989dd1beee0a53ef97f27ab483d1b293a701ec69d70f04f70826f169ffff15bc",
     "hitechcloud-domain-sdk/references/endpoints.md": "2fa323e510ef7fb8bf103c22db836d4606b3870427b01ff527032452a5ef22e4",
     "hitechcloud-domains/SKILL.md": "a2d54b8a1fbbad0ed4fce4583403e7d2b810253e0244ddd791e89c15a30c9fd1",
-    "hitechcloud-ecosystem/SKILL.md": "6d21b54dbdfcb2ceb0f4cdb71214a492caaba0155480b12476ff826d5cd53120",
-    "hitechcloud-ecosystem/references/catalogue.md": "94e6e0b8af0ea239561d7e309536354c3c71a1b87fdb4aad492569d469d009fa",
+    "hitechcloud-ecosystem/SKILL.md": "12706dbb852d58f4630b7b3b84df12527b13e9158c0108000d9850a3c4130726",
+    "hitechcloud-ecosystem/references/catalogue.md": "2a4309b26441321b29a136a95451b1c81bd1c900935fdc0a02d4f1258a466992",
     "hitechcloud-einvoice-sdk/SKILL.md": "0e83bdfc739c75beda72fce1c8aaf7dc075333e9858afdf53b2c8ee4ba90fd5f",
     "hitechcloud-einvoice-sdk/references/endpoints.md": "db291b59a7576b88a39581e77ac1119876b410612df7b669bc9fbdf3f6ec4b54",
     "hitechcloud-ekyc-sdk/SKILL.md": "71f960bb9c837f5c10a20c6417349740c39cf3a87f18b90e754b1ae85d55c2ce",
@@ -90,7 +90,8 @@
     "hitechcloud-user-api/SKILL.md": "48ac7573b6ef216113d77fe1f6671d636a3d5907ebbe67da2425e26d3fbc7ee8",
     "hitechcloud-user-api/references/endpoints.md": "7dd87ab5052cb956adb8a45c55cd5e4b56d2c5d2cd35dd5ce5184bf0bfd95023",
     "hitechcloud-user-api/scripts/hitechcloud_api.py": "07495a55cc5deca2df1b887d3c2a9a4485a598a7cec5f667f1c77a3c958e0f31",
-    "hitechcloud-vdb-mariadb/SKILL.md": "0ff0d0584d3b78bbba8835a7548f5445d93439313567d1ae54a4d5b605e008b7",
+    "hitechcloud-vdb-mariadb/SKILL.md": "208796183fa39c44dafe286e9f2f67464fb40a2e16b08f8c368bbfa8832d49c1",
+    "hitechcloud-vdb-mariadb/references/repositories.md": "e263738ee92e0a74bc8018e1b3f79bacfba3d1fd45756e0754630e4714493026",
     "hitechcloud-vneid-sdk/SKILL.md": "126fa69b251db3e433fb6745ac6aef1687b19f093e43a9cd47e55f4233c7ddc9",
     "hitechcloud-waf-sdk/SKILL.md": "1098eb8303497b6ccdefb11f5897449b8e928f25d482511f2479a41dfc641707",
     "hitechcloud-webhooks/SKILL.md": "43103e87401f2bf93f40d204ff629787a9fe18dd94fb0cc2e7d14ab8ca1a0ee9",

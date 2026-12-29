@@ -159,19 +159,19 @@ Generated from catalogue.json (checked 2026-12-29). `yes` = found on the public 
 | [hitechcloud-panel-releases](https://github.com/hitechcloudvn/hitechcloud-panel-releases) | hosting-control-panel | `<component>-v<version>` | HiTechCloud Panel builds; SHA256SUMS + SHA256SUMS.asc (GPG `9A8B5A338EF9F1E58AD25368B005666BC054D302`) + SHA256SUMS.sig (Ed25519 `a75d0fef44427f5c` from 4.3.2); RPM/DEB repository https://packages.panel.hitechcloud.vn |
 | [vietqr-core-sdk](https://github.com/hitechcloudvn/vietqr-core-sdk) | sdk-product | v1.0.0 | swiftpm `VietQR` git; nuget `VietQR.Core.SDK` no; go `github.com/hitechcloudvn/vietqr-core-sdk/sdks/golang` yes; maven `io.vietqr:vietqr-core-sdk` no; npm `@vietqr/core-sdk` no; packagist `vietqr/core-sdk` no; pypi `vietqr-core` no; rubygems `vietqr` no; crates.io `vietqr` no; crates.io `vietqr-gateway` no |
 | [homebrew-tap](https://github.com/hitechcloudvn/homebrew-tap) | mail-and-distribution |  | homebrew `hitechcloudvn/tap/hitechcloud-cli` yes; homebrew-cask `hitechcloudvn/tap/hitechcloud-mail` yes |
-| [hitechcloud-skills](https://github.com/hitechcloudvn/hitechcloud-skills) | ai-client-plugin | v0.4.1 |  |
-| [hitechcloud-codex](https://github.com/hitechcloudvn/hitechcloud-codex) | ai-client-plugin | v0.4.1 |  |
-| [hitechcloud-chatgpt](https://github.com/hitechcloudvn/hitechcloud-chatgpt) | ai-client-plugin | v0.4.1 |  |
-| [hitechcloud-gemini](https://github.com/hitechcloudvn/hitechcloud-gemini) | ai-client-plugin | v0.4.1 |  |
+| [hitechcloud-skills](https://github.com/hitechcloudvn/hitechcloud-skills) | ai-client-plugin | v0.4.2 |  |
+| [hitechcloud-codex](https://github.com/hitechcloudvn/hitechcloud-codex) | ai-client-plugin | v0.4.2 |  |
+| [hitechcloud-chatgpt](https://github.com/hitechcloudvn/hitechcloud-chatgpt) | ai-client-plugin | v0.4.2 |  |
+| [hitechcloud-gemini](https://github.com/hitechcloudvn/hitechcloud-gemini) | ai-client-plugin | v0.4.2 |  |
 | [hitechcloud-adk](https://github.com/hitechcloudvn/hitechcloud-adk) | ai-client-plugin | v0.1.0 |  |
-| [hitechcloud-copilot](https://github.com/hitechcloudvn/hitechcloud-copilot) | ai-client-plugin | v0.4.1 |  |
+| [hitechcloud-copilot](https://github.com/hitechcloudvn/hitechcloud-copilot) | ai-client-plugin | v0.4.2 |  |
 | [hitechcloud-copilot-studio](https://github.com/hitechcloudvn/hitechcloud-copilot-studio) | ai-client-plugin | v0.1.0 |  |
-| [hitechcloud-kiro](https://github.com/hitechcloudvn/hitechcloud-kiro) | ai-client-plugin | v0.4.1 |  |
-| [hitechcloud-cursor](https://github.com/hitechcloudvn/hitechcloud-cursor) | ai-client-plugin | v0.4.1 |  |
-| [hitechcloud-windsurf](https://github.com/hitechcloudvn/hitechcloud-windsurf) | ai-client-plugin | v0.4.1 |  |
-| [hitechcloud-cline](https://github.com/hitechcloudvn/hitechcloud-cline) | ai-client-plugin | v0.4.1 |  |
-| [hitechcloud-roo](https://github.com/hitechcloudvn/hitechcloud-roo) | ai-client-plugin | v0.4.1 |  |
-| [hitechcloud-continue](https://github.com/hitechcloudvn/hitechcloud-continue) | ai-client-plugin | v0.4.1 |  |
+| [hitechcloud-kiro](https://github.com/hitechcloudvn/hitechcloud-kiro) | ai-client-plugin | v0.4.2 |  |
+| [hitechcloud-cursor](https://github.com/hitechcloudvn/hitechcloud-cursor) | ai-client-plugin | v0.4.2 |  |
+| [hitechcloud-windsurf](https://github.com/hitechcloudvn/hitechcloud-windsurf) | ai-client-plugin | v0.4.2 |  |
+| [hitechcloud-cline](https://github.com/hitechcloudvn/hitechcloud-cline) | ai-client-plugin | v0.4.2 |  |
+| [hitechcloud-roo](https://github.com/hitechcloudvn/hitechcloud-roo) | ai-client-plugin | v0.4.2 |  |
+| [hitechcloud-continue](https://github.com/hitechcloudvn/hitechcloud-continue) | ai-client-plugin | v0.4.2 |  |
 | [hitechcloud-zed](https://github.com/hitechcloudvn/hitechcloud-zed) | ai-client-plugin | v0.1.1 |  |
 | [hitechcloud-neovim](https://github.com/hitechcloudvn/hitechcloud-neovim) | ai-client-plugin | v0.1.0 |  |
 | [hitechcloud-jetbrains](https://github.com/hitechcloudvn/hitechcloud-jetbrains) | ai-client-plugin | v0.1.0 |  |
@@ -181,3 +181,19 @@ Generated from catalogue.json (checked 2026-12-29). `yes` = found on the public 
 | [vdb-mariadb-vector-rag-vi](https://github.com/hitechcloudvn/vdb-mariadb-vector-rag-vi) | database |  | Vietnamese RAG starter kit on MariaDB Vector (MariaDB 11.8) with the HiTechCloud AI Gateway |
 | [vdb-mariadb-migrate](https://github.com/hitechcloudvn/vdb-mariadb-migrate) | database |  | Migrate to MariaDB / vDB MariaDB: MySQL compatibility checker, PostgreSQL DDL translator and migration runbook CLI |
 | [vdb-mariadb-slow-query-advisor](https://github.com/hitechcloudvn/vdb-mariadb-slow-query-advisor) | database |  | Read-only slow query and index advisor for MariaDB: performance_schema/slow log, EXPLAIN FORMAT=JSON, index suggestions, optional AI explanation |
+| [vdb-mariadb-mcp](https://github.com/hitechcloudvn/vdb-mariadb-mcp) | database |  | HiTechCloud's own read-only MCP server for vDB MariaDB: connection and privilege checks, top queries, EXPLAIN, index and vector status |
+| [vdb-mariadb-agent-plugins](https://github.com/hitechcloudvn/vdb-mariadb-agent-plugins) | database |  | vDB plugin for Claude Code, Codex, Cursor, VS Code and OpenCode: the vDB MCP server and skills, alongside the official MariaDB AI Plugins |
+| [vdb-mariadb-terraform](https://github.com/hitechcloudvn/vdb-mariadb-terraform) | database |  | Terraform module that orders and manages vDB MariaDB through the HiTechCloud provider |
+| [vdb-mariadb-backup-pitr](https://github.com/hitechcloudvn/vdb-mariadb-backup-pitr) | database |  | Logical backup and point-in-time recovery examples, tested end to end |
+| [vdb-mariadb-dev-compose](https://github.com/hitechcloudvn/vdb-mariadb-dev-compose) | database |  | Docker Compose and Helm for local dev parity with vDB versions, TLS and replicas |
+| [vdb-mariadb-benchmark](https://github.com/hitechcloudvn/vdb-mariadb-benchmark) | database |  | Reproducible sysbench methodology and result parser for managed MariaDB |
+| [vdb-mariadb-observability](https://github.com/hitechcloudvn/vdb-mariadb-observability) | database |  | Client-side monitoring: exporter config, tested Prometheus alerts, Grafana dashboard |
+| [vdb-mariadb-ci-actions](https://github.com/hitechcloudvn/vdb-mariadb-ci-actions) | database |  | GitHub Actions to test applications against the vDB MariaDB version matrix |
+| [vdb-mariadb-snippets](https://github.com/hitechcloudvn/vdb-mariadb-snippets) | database |  | TLS, pooling, failover retry and read/write split snippets in eight languages |
+| [vdb-mariadb-laravel-example](https://github.com/hitechcloudvn/vdb-mariadb-laravel-example) | database |  | Laravel example app on vDB MariaDB |
+| [vdb-mariadb-nextjs-example](https://github.com/hitechcloudvn/vdb-mariadb-nextjs-example) | database |  | Next.js example app on vDB MariaDB |
+| [vdb-mariadb-fastapi-example](https://github.com/hitechcloudvn/vdb-mariadb-fastapi-example) | database |  | FastAPI example app on vDB MariaDB |
+| [vdb-mariadb-go-example](https://github.com/hitechcloudvn/vdb-mariadb-go-example) | database |  | Go example service on vDB MariaDB |
+| [vdb-mariadb-rust-example](https://github.com/hitechcloudvn/vdb-mariadb-rust-example) | database |  | Rust example service on vDB MariaDB |
+| [vdb-mariadb-workshop](https://github.com/hitechcloudvn/vdb-mariadb-workshop) | database |  | Workshop curriculum for Vietnamese AI startups: AI agents (MCP) and MariaDB, slides and checked labs |
+| [vdb-mariadb-ecosystem](https://github.com/hitechcloudvn/vdb-mariadb-ecosystem) | database |  | Index of the 33 vDB MariaDB repositories (catalog.json, README in Vietnamese and English) |
