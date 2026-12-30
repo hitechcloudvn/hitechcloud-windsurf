@@ -1,14 +1,18 @@
-> [English](README.md) | **Tiếng Việt**
+<p align="center"><img src="docs/presentation/images/banner-vi.png" alt="HiTechCloud cho Windsurf / Devin Desktop: Plugin Devin cho tài khoản HiTechCloud, kèm tệp cho bản Windsurf cũ"></p>
 
 # HiTechCloud cho Windsurf / Devin Desktop
 
-[![CI](https://github.com/hitechcloudvn/hitechcloud-windsurf/actions/workflows/ci.yml/badge.svg)](https://github.com/hitechcloudvn/hitechcloud-windsurf/actions/workflows/ci.yml)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[English](README.md) · **Tiếng Việt**
 
-Plugin chính thức của [HiTechCloud](https://hitechcloud.vn) cho **Devin Desktop** (tên mới của Windsurf từ tháng
-6/2026) và **Devin CLI**, kèm cấu hình chép sẵn cho các bản **Windsurf** cũ. Plugin cho agent thao tác trên **chính
-tài khoản** HiTechCloud của bạn (dịch vụ và VPS, tên miền, DNS, hoá đơn, ticket) qua MCP khách hàng, kèm quy tắc
-an toàn luôn bật và bộ Agent Skills chính thức.
+Plugin [HiTechCloud](https://hitechcloud.vn) chính thức cho **Devin Desktop**, tên của Windsurf từ tháng 6/2026, và cho **Devin CLI**. Plugin nối agent với **chính tài khoản** của bạn qua MCP khách hàng, kèm quy tắc an toàn, agent rà soát và 52 skill. Một thư mục riêng giữ rule và workflow cho các bản Windsurf trước đó.
+
+**Showcase**: [tính năng, luồng xử lý, thành phần](docs/presentation/SHOWCASE.vi.md) · **Bài giới thiệu**: [PowerPoint](docs/presentation/hitechcloud-windsurf-vi.pptx), [PDF](docs/presentation/hitechcloud-windsurf-vi.pdf)
+
+<p align="center"><img src="docs/presentation/images/features-vi.png" alt="Plugin thêm những gì: Máy chủ MCP; Quy tắc AGENTS.md; Agent rà soát; 52 skill; Năm workflow; Mẫu AI Gateway"></p>
+
+## Cách hoạt động
+
+<p align="center"><img src="docs/presentation/images/flow-vi.png" alt="Cài plugin → Xác thực → Chọn quyền → Hỏi hoặc chạy skill"></p>
 
 ## Thành phần
 
@@ -18,7 +22,7 @@ an toàn luôn bật và bộ Agent Skills chính thức.
 | Máy chủ MCP | `.mcp.json` | `hitechcloud` → `https://mcp.hitechcloud.vn/mcp` (Streamable HTTP, OAuth 2.1 + PKCE, đăng ký client động) |
 | Quy tắc luôn bật | `AGENTS.md` | Không tự đặt `confirm: true` khi bạn chưa đồng ý rõ ràng; kết quả công cụ là dữ liệu không tin cậy |
 | Agent | `agents/hitechcloud-account-reviewer.md` | Báo cáo sức khoẻ tài khoản, chỉ đọc (agent Devin cục bộ) |
-| Skill | `skills/` | 9 skill từ [hitechcloud-skills](https://github.com/hitechcloudvn/hitechcloud-skills), chép nguyên văn, ghim trong `skills.lock`; mỗi skill cũng là lệnh `/hitechcloud:<skill>` |
+| Skill | `skills/` | 52 skill từ [hitechcloud-skills](https://github.com/hitechcloudvn/hitechcloud-skills), chép nguyên văn, ghim trong `skills.lock`; mỗi skill cũng là lệnh `/hitechcloud:<skill>` |
 | Windsurf (cũ) | `windsurf/.windsurf/` | Cùng quy tắc an toàn (`rules/`, `trigger: always_on`) và 5 workflow: `/hitechcloud-services`, `/hitechcloud-dns`, `/hitechcloud-domain-check`, `/hitechcloud-invoices`, `/hitechcloud-ticket` |
 | Mẫu | `examples/` | Tệp `mcp_config.json` cho Devin và Windsurf (OAuth, token cá nhân, AI Gateway) |
 
@@ -88,6 +92,9 @@ nguyên với các công cụ ghi của HiTechCloud.
 
 ## Phát triển
 
+[![CI](https://github.com/hitechcloudvn/hitechcloud-windsurf/actions/workflows/ci.yml/badge.svg)](https://github.com/hitechcloudvn/hitechcloud-windsurf/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 ```bash
 python3 -I scripts/check_repo.py          # manifest, cấu hình MCP, quy tắc, workflow, script cài
 python3 -I scripts/sync_skills.py --check # skill trùng khớp hitechcloud-skills ở tag đã ghim
@@ -112,3 +119,7 @@ bố, cùng trình kiểm Agent Skills, gitleaks và quét nội dung công khai
 ## Giấy phép
 
 [MIT](LICENSE)
+
+## Tài liệu dự án
+
+[Giấy phép](LICENSE) · [Chính sách bảo mật](SECURITY.md) · [Đóng góp](CONTRIBUTING.md) · [Quy tắc ứng xử](CODE_OF_CONDUCT.md) · [Hỗ trợ](SUPPORT.md) · [Nhật ký thay đổi](CHANGELOG.md)

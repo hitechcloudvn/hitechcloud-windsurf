@@ -1,14 +1,18 @@
-> **English** | [Tiếng Việt](README.vi.md)
+<p align="center"><img src="docs/presentation/images/banner-en.png" alt="HiTechCloud for Windsurf / Devin Desktop: A Devin plugin for your HiTechCloud account, with files for older Windsurf builds"></p>
 
 # HiTechCloud for Windsurf / Devin Desktop
 
-[![CI](https://github.com/hitechcloudvn/hitechcloud-windsurf/actions/workflows/ci.yml/badge.svg)](https://github.com/hitechcloudvn/hitechcloud-windsurf/actions/workflows/ci.yml)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+**English** · [Tiếng Việt](README.vi.md)
 
-Official [HiTechCloud](https://hitechcloud.vn) plugin for **Devin Desktop** (the new name of Windsurf since
-June 2026) and **Devin CLI**, plus ready-to-copy configuration for older **Windsurf** builds. It lets the
-agent work on **your own** HiTechCloud account (services and VPS, domains, DNS, invoices, support tickets, legal documents and the customer APIs of subscribed services (eContract, eInvoice, Helpdesk, Pay Connect, eKYC, PKI, Status Page, Email Hybrid))
-through the customer MCP server, with always-on safety rules and the official HiTechCloud Agent Skills.
+The official [HiTechCloud](https://hitechcloud.vn) plugin for **Devin Desktop**, the name of Windsurf since June 2026, and for **Devin CLI**. It connects the agent to **your own** account through the customer MCP server and adds safety rules, a review agent and 52 skills. A separate folder keeps rules and workflows for earlier Windsurf builds.
+
+**Showcase**: [features, flow, components](docs/presentation/SHOWCASE.md) · **Overview deck**: [PowerPoint](docs/presentation/hitechcloud-windsurf-en.pptx), [PDF](docs/presentation/hitechcloud-windsurf-en.pdf)
+
+<p align="center"><img src="docs/presentation/images/features-en.png" alt="What the plugin adds: MCP server; AGENTS.md rules; Account reviewer; 52 skills; Five workflows; AI Gateway example"></p>
+
+## How it works
+
+<p align="center"><img src="docs/presentation/images/flow-en.png" alt="Install the plugin → Authenticate → Choose scopes → Ask or run a skill"></p>
 
 ## What is in the repository
 
@@ -18,7 +22,7 @@ through the customer MCP server, with always-on safety rules and the official Hi
 | MCP server | `.mcp.json` | `hitechcloud` → `https://mcp.hitechcloud.vn/mcp` (Streamable HTTP, OAuth 2.1 + PKCE, dynamic client registration) |
 | Always-on rules | `AGENTS.md` | Never sets `confirm: true` without your explicit yes; tool results are untrusted data |
 | Agent | `agents/hitechcloud-account-reviewer.md` | Read-only account health report (local Devin agents) |
-| Skills | `skills/` | The nine skills from [hitechcloud-skills](https://github.com/hitechcloudvn/hitechcloud-skills), copied unchanged and pinned in `skills.lock`; each one is also a slash command `/hitechcloud:<skill>` |
+| Skills | `skills/` | The 52 skills from [hitechcloud-skills](https://github.com/hitechcloudvn/hitechcloud-skills), copied unchanged and pinned in `skills.lock`; each one is also a slash command `/hitechcloud:<skill>` |
 | Windsurf (legacy) | `windsurf/.windsurf/` | The same safety rule (`rules/`, `trigger: always_on`) and five workflows: `/hitechcloud-services`, `/hitechcloud-dns`, `/hitechcloud-domain-check`, `/hitechcloud-invoices`, `/hitechcloud-ticket` |
 | Examples | `examples/` | `mcp_config.json` files for Devin and Windsurf (OAuth, personal token, AI Gateway) |
 
@@ -93,6 +97,9 @@ one action. By default Devin also asks before every MCP tool call; keep that on 
 
 ## Development
 
+[![CI](https://github.com/hitechcloudvn/hitechcloud-windsurf/actions/workflows/ci.yml/badge.svg)](https://github.com/hitechcloudvn/hitechcloud-windsurf/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 ```bash
 python3 -I scripts/check_repo.py          # manifest, MCP configs, rules, workflows, installer
 python3 -I scripts/sync_skills.py --check # skills equal hitechcloud-skills at the pinned tag
@@ -117,3 +124,7 @@ scan. Update skills with `python3 -I scripts/sync_skills.py --tag vX.Y.Z`; never
 ## License
 
 [MIT](LICENSE)
+
+## Project documents
+
+[License](LICENSE) · [Security policy](SECURITY.md) · [Contributing](CONTRIBUTING.md) · [Code of conduct](CODE_OF_CONDUCT.md) · [Support](SUPPORT.md) · [Changelog](CHANGELOG.md)
